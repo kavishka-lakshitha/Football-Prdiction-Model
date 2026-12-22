@@ -1,1 +1,77 @@
-{"slip":null,"record":{"met":{"settled":0,"won":0,"profit":0},"other":{"settled":0,"won":0,"profit":0}},"sources":[],"updated":null}
+{
+"slip": {
+"id": 1,
+"created_at": "2026-12-22T08:40:48.770894+00:00",
+"status": "INSUFFICIENT DATA",
+"met": false,
+"model_version": "v20261222-0720",
+"date": "2026-12-22",
+"prediction_time": "2026-12-22T14:10:48.769402+05:30",
+"timezone": "Asia/Colombo",
+"matches_analysed": 0,
+"settings": {
+"min_odds": 1.2,
+"max_odds": 1.4,
+"target_prob": 0.75,
+"max_sigma": 0.025,
+"min_team_matches": 10,
+"exclude_lower": true,
+"max_odds_age_hours": 78.0,
+"max_history_age_days": 21,
+"equivalence_tol": 0.005
+},
+"matches_qualified": 0,
+"rejections": {},
+"reason": "No upcoming fixtures with data were received for the next 24 hours. Check Data Source Status.",
+"selections": []
+},
+"record": {
+"met": {
+"settled": 0,
+"won": 0,
+"profit": 0
+},
+"other": {
+"settled": 0,
+"won": 0,
+"profit": 0
+}
+},
+"sources": [
+{
+"name": "football-data.co.uk",
+"ok": true,
+"configured": true,
+"error": null
+},
+{
+"name": "the-odds-api",
+"ok": false,
+"configured": false,
+"error": "Awaiting API key"
+},
+{
+"name": "api-football",
+"ok": false,
+"configured": false,
+"error": "Awaiting API key"
+},
+{
+"name": "football-data.org",
+"ok": false,
+"configured": false,
+"error": "Awaiting API key"
+}
+],
+"updated": "2026-12-22T08:40:48.776221+00:00",
+"leagues": 38,
+"results": {
+"added": 2813,
+"state_to": "2026-12-21"
+},
+"fixtures": {
+"received": 179,
+"matched": 179,
+"unmatched": []
+}
+}

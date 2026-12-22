@@ -1,0 +1,14 @@
+{
+ "rows_in": 238858,
+ "dropped_missing_identity": 0,
+ "dropped_invalid_score": 0,
+ "dropped_duplicates": 0,
+ "dropped_near_duplicates": 6,
+ "blanked_o_h_o_d_o_a": 17,
+ "blanked_m_h_m_d_m_a": 149,
+ "blanked_o_o25_o_u25": 50,
+ "blanked_m_o25_m_u25": 81,
+ "blanked_o_ahh_o_aha": 68,
+ "rows_out": 238852,
+ "dropped_no_result": 4
+}

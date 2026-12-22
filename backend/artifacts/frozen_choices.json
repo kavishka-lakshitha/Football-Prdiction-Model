@@ -1,0 +1,20 @@
+{
+ "devig": "power",
+ "methods": {
+  "12": "none",
+  "1X": "none",
+  "A": "none",
+  "AHA": "none",
+  "AHH": "none",
+  "D": "none",
+  "H": "none",
+  "O": "platt",
+  "U": "platt",
+  "X2": "none"
+ },
+ "risk": {
+  "max_sigma": 0.025,
+  "no_lower": true,
+  "min_n": 10
+ }
+}

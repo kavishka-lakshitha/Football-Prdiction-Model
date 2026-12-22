@@ -1,0 +1,53 @@
+name: Daily slip
+on:
+  schedule:
+    - cron: "37 6 * * *"    # 12:07 pm Sri Lanka
+    - cron: "22 14 * * *"   # 7:52 pm Sri Lanka, after new Tuesday and Friday prices
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-slip
+jobs:
+  slip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/cache@v6
+        with:
+          path: backend/data/Matches.csv
+          key: match-history-v1
+      - name: Install
+        run: pip install -q -r backend/requirements.txt
+      - name: Build today's slip
+        working-directory: backend
+        env:
+          FSL_ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          FSL_API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          python -m fsl.seed
+          python -m fsl.publish ../site
+      - name: Save the history
+        run: |
+          git config user.name "daily-slip"
+          git config user.email "daily-slip@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Slip update $(TZ=Asia/Colombo date +'%F %H:%M')"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

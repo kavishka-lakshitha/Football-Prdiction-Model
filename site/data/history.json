@@ -164,5 +164,31 @@
 "rejections": {},
 "reason": "No upcoming fixtures with data were received for the next 24 hours. Check Data Source Status.",
 "selections": []
+},
+{
+"id": 4,
+"created_at": "2026-12-24T20:04:38.161659+00:00",
+"status": "INSUFFICIENT DATA",
+"met": false,
+"model_version": "v20261222-0720",
+"date": "2026-12-25",
+"prediction_time": "2026-12-25T01:34:38.160319+05:30",
+"timezone": "Asia/Colombo",
+"matches_analysed": 0,
+"settings": {
+"min_odds": 1.2,
+"max_odds": 1.4,
+"target_prob": 0.75,
+"max_sigma": 0.025,
+"min_team_matches": 10,
+"exclude_lower": true,
+"max_odds_age_hours": 78.0,
+"max_history_age_days": 21,
+"equivalence_tol": 0.005
+},
+"matches_qualified": 0,
+"rejections": {},
+"reason": "No upcoming fixtures with data were received for the next 24 hours. Check Data Source Status.",
+"selections": []
 }
 ]

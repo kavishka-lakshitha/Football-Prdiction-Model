@@ -125,16 +125,28 @@
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
-"reason": "Today's strongest pick is below the 75% target, so it is not recommended."
+"reason": "Today's strongest pick is below the 75% target, so it is not recommended.",
+"result": {
+"kind": "settled",
+"at": "2026-12-24T14:20:29.526966+00:00",
+"result": "lost",
+"gross_return": 0.0,
+"legs": [
+{
+"outcome": "loss",
+"score": "1-1"
+}
+]
+}
 },
 {
-"id": 3,
-"created_at": "2026-12-23T20:01:52.632931+00:00",
+"id": 4,
+"created_at": "2026-12-24T14:20:29.582824+00:00",
 "status": "INSUFFICIENT DATA",
 "met": false,
 "model_version": "v20261222-0720",
 "date": "2026-12-24",
-"prediction_time": "2026-12-24T01:31:52.631269+05:30",
+"prediction_time": "2026-12-24T19:50:29.581109+05:30",
 "timezone": "Asia/Colombo",
 "matches_analysed": 0,
 "settings": {

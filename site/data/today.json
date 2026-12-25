@@ -1,14 +1,14 @@
 {
 "slip": {
 "id": 5,
-"created_at": "2026-12-25T14:16:58.766065+00:00",
-"status": "TARGET NOT ACHIEVED",
-"met": false,
+"created_at": "2026-12-25T19:58:50.473805+00:00",
+"status": "WAIT FOR LINEUP CONFIRMATION",
+"met": true,
 "model_version": "v20261222-0720",
-"date": "2026-12-25",
-"prediction_time": "2026-12-25T19:46:58.371294+05:30",
+"date": "2026-12-26",
+"prediction_time": "2026-12-26T01:28:50.115711+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 6,
+"matches_analysed": 74,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -20,30 +20,30 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 4,
+"matches_qualified": 29,
 "rejections": {
-"Lower divisions are excluded by the tested policy": 2
+"Lower divisions are excluded by the tested policy": 45
 },
 "selections": [
 {
-"fixture_id": 20,
-"div": "E1",
+"fixture_id": 15,
+"div": "E0",
 "country": "England",
-"league": "Championship",
-"home": "Bolton",
-"away": "Burnley",
-"kickoff": "2026-12-26T12:30:00+00:00",
-"kickoff_local": "2026-12-26 18:00",
+"league": "Premier League",
+"home": "Hull",
+"away": "Liverpool",
+"kickoff": "2026-12-26T17:30:00+00:00",
+"kickoff_local": "2026-12-26 23:00",
 "market": "12",
 "line": null,
 "label": "Home or away",
-"odds": 1.2787644787644787,
+"odds": 1.2213578500707214,
 "dutched": true,
 "bookmaker": "bet365",
-"odds_observed_at": "2026-12-22T13:00:00+00:00",
-"p": 0.7345350500565996,
-"p_market": 0.741699313324623,
-"sigma": 0.013072565719157988,
+"odds_observed_at": "2026-12-25T17:00:00+00:00",
+"p": 0.7874675257297639,
+"p_market": 0.792397093821141,
+"sigma": 0.012621822669219612,
 "risk": {
 "level": "medium",
 "score": 27,
@@ -68,33 +68,33 @@
 "lineups_confirmed": false
 },
 "evidence": [
-"Expected goals 1.61 v 1.39",
-"Elo 1598 v 1612",
-"Points per game over the last 10: 1.6 v 0.9",
-"Bookmaker's margin-free estimate 74.2% against 73.5% here"
+"Expected goals 1.02 v 2.13",
+"Elo 1774 v 1999",
+"Points per game over the last 10: 1.5 v 2.0",
+"Bookmaker's margin-free estimate 79.2% against 78.7% here"
 ],
-"failure": "The match is drawn (27% likely)"
+"failure": "The match is drawn (21% likely)"
 }
 ],
 "summary": {
 "legs": 1,
-"odds": 1.2787644787644787,
-"prob": 0.7345350500565996,
-"prob_lose": 0.2654649499434004,
-"conservative": 0.7214624843374416,
+"odds": 1.2213578500707214,
+"prob": 0.7874675257297639,
+"prob_lose": 0.21253247427023614,
+"conservative": 0.7748457030605442,
 "interval": [
-0.7079383155408887,
-0.7593018149121505
+0.7614833388894997,
+0.811104896629357
 ],
-"breakeven": 0.7820048309178744,
-"ev": -0.06070266958013215,
-"worst_case": 0.7083899186182836,
+"breakeven": 0.8187608569774174,
+"ev": -0.038220355774185144,
+"worst_case": 0.7622238803913246,
 "proven_optimal": true,
-"odds_verified_at": "2026-12-22T13:00:00+00:00",
+"odds_verified_at": "2026-12-25T17:00:00+00:00",
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
-"reason": "Today's strongest pick is below the 75% target, so it is not recommended."
+"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
 },
 "record": {
 "met": {
@@ -134,7 +134,7 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2026-12-25T14:17:00.657539+00:00",
+"updated": "2026-12-25T19:58:52.359800+00:00",
 "leagues": 38,
 "results": {
 "added": 2823,

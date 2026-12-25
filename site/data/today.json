@@ -1,14 +1,14 @@
 {
 "slip": {
-"id": 4,
-"created_at": "2026-12-24T20:04:38.161659+00:00",
-"status": "INSUFFICIENT DATA",
+"id": 5,
+"created_at": "2026-12-25T14:16:58.766065+00:00",
+"status": "TARGET NOT ACHIEVED",
 "met": false,
 "model_version": "v20261222-0720",
 "date": "2026-12-25",
-"prediction_time": "2026-12-25T01:34:38.160319+05:30",
+"prediction_time": "2026-12-25T19:46:58.371294+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 0,
+"matches_analysed": 6,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -20,10 +20,81 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 0,
-"rejections": {},
-"reason": "No upcoming fixtures with data were received for the next 24 hours. Check Data Source Status.",
-"selections": []
+"matches_qualified": 4,
+"rejections": {
+"Lower divisions are excluded by the tested policy": 2
+},
+"selections": [
+{
+"fixture_id": 20,
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"home": "Bolton",
+"away": "Burnley",
+"kickoff": "2026-12-26T12:30:00+00:00",
+"kickoff_local": "2026-12-26 18:00",
+"market": "12",
+"line": null,
+"label": "Home or away",
+"odds": 1.2787644787644787,
+"dutched": true,
+"bookmaker": "bet365",
+"odds_observed_at": "2026-12-22T13:00:00+00:00",
+"p": 0.7345350500565996,
+"p_market": 0.741699313324623,
+"sigma": 0.013072565719157988,
+"risk": {
+"level": "medium",
+"score": 27,
+"factors": [
+{
+"name": "Model disagreement",
+"points": 12,
+"detail": "Models differ: standard error 3.2% on the result"
+},
+{
+"name": "Injuries unknown",
+"points": 10,
+"detail": "No injury feed connected"
+},
+{
+"name": "Lineups unconfirmed",
+"points": 5,
+"detail": "Published about an hour before kick-off"
+}
+],
+"reject": [],
+"lineups_confirmed": false
+},
+"evidence": [
+"Expected goals 1.61 v 1.39",
+"Elo 1598 v 1612",
+"Points per game over the last 10: 1.6 v 0.9",
+"Bookmaker's margin-free estimate 74.2% against 73.5% here"
+],
+"failure": "The match is drawn (27% likely)"
+}
+],
+"summary": {
+"legs": 1,
+"odds": 1.2787644787644787,
+"prob": 0.7345350500565996,
+"prob_lose": 0.2654649499434004,
+"conservative": 0.7214624843374416,
+"interval": [
+0.7079383155408887,
+0.7593018149121505
+],
+"breakeven": 0.7820048309178744,
+"ev": -0.06070266958013215,
+"worst_case": 0.7083899186182836,
+"proven_optimal": true,
+"odds_verified_at": "2026-12-22T13:00:00+00:00",
+"correlation": "One selection per match; residual dependence between matches measured near zero in testing"
+},
+"bookmaker": "bet365 (reference, verify on 1xBet)",
+"reason": "Today's strongest pick is below the 75% target, so it is not recommended."
 },
 "record": {
 "met": {
@@ -63,7 +134,7 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2026-12-24T20:04:40.523718+00:00",
+"updated": "2026-12-25T14:17:00.657539+00:00",
 "leagues": 38,
 "results": {
 "added": 2823,

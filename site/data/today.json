@@ -1,14 +1,14 @@
 {
 "slip": {
-"id": 5,
-"created_at": "2026-12-25T19:58:50.473805+00:00",
+"id": 6,
+"created_at": "2026-12-26T18:59:23.422445+00:00",
 "status": "WAIT FOR LINEUP CONFIRMATION",
 "met": true,
 "model_version": "v20261222-0720",
-"date": "2026-12-26",
-"prediction_time": "2026-12-26T01:28:50.115711+05:30",
+"date": "2026-12-27",
+"prediction_time": "2026-12-27T00:29:23.161675+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 74,
+"matches_analysed": 20,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -20,38 +20,41 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 29,
-"rejections": {
-"Lower divisions are excluded by the tested policy": 45
-},
+"matches_qualified": 20,
+"rejections": {},
 "selections": [
 {
-"fixture_id": 15,
+"fixture_id": 17,
 "div": "E0",
 "country": "England",
 "league": "Premier League",
-"home": "Hull",
-"away": "Liverpool",
-"kickoff": "2026-12-26T17:30:00+00:00",
-"kickoff_local": "2026-12-26 23:00",
+"home": "Coventry",
+"away": "Chelsea",
+"kickoff": "2026-12-27T14:00:00+00:00",
+"kickoff_local": "2026-12-27 19:30",
 "market": "12",
 "line": null,
 "label": "Home or away",
-"odds": 1.2213578500707214,
+"odds": 1.2073170731707317,
 "dutched": true,
 "bookmaker": "bet365",
 "odds_observed_at": "2026-12-25T17:00:00+00:00",
-"p": 0.7874675257297639,
-"p_market": 0.792397093821141,
-"sigma": 0.012621822669219612,
+"p": 0.7876829305668274,
+"p_market": 0.794999893569524,
+"sigma": 0.01347804162637604,
 "risk": {
 "level": "medium",
-"score": 27,
+"score": 42,
 "factors": [
 {
 "name": "Model disagreement",
 "points": 12,
 "detail": "Models differ: standard error 3.2% on the result"
+},
+{
+"name": "Market disagreement",
+"points": 15,
+"detail": "The goals model and the bookmaker differ by 12% on the home win"
 },
 {
 "name": "Injuries unknown",
@@ -68,27 +71,27 @@
 "lineups_confirmed": false
 },
 "evidence": [
-"Expected goals 1.02 v 2.13",
-"Elo 1774 v 1999",
-"Points per game over the last 10: 1.5 v 2.0",
-"Bookmaker's margin-free estimate 79.2% against 78.7% here"
+"Expected goals 1.16 v 2.07",
+"Elo 1765 v 1897",
+"Points per game over the last 10: 1.0 v 1.3",
+"Bookmaker's margin-free estimate 79.5% against 78.8% here"
 ],
 "failure": "The match is drawn (21% likely)"
 }
 ],
 "summary": {
 "legs": 1,
-"odds": 1.2213578500707214,
-"prob": 0.7874675257297639,
-"prob_lose": 0.21253247427023614,
-"conservative": 0.7748457030605442,
+"odds": 1.2073170731707317,
+"prob": 0.7876829305668274,
+"prob_lose": 0.21231706943317263,
+"conservative": 0.7742048889404514,
 "interval": [
-0.7614833388894997,
-0.811104896629357
+0.7598574520112854,
+0.8128466478469015
 ],
-"breakeven": 0.8187608569774174,
-"ev": -0.038220355774185144,
-"worst_case": 0.7622238803913246,
+"breakeven": 0.8282828282828283,
+"ev": -0.04901694968151338,
+"worst_case": 0.7607268473140752,
 "proven_optimal": true,
 "odds_verified_at": "2026-12-25T17:00:00+00:00",
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
@@ -134,7 +137,7 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2026-12-26T13:41:50.214535+00:00",
+"updated": "2026-12-26T18:59:23.755422+00:00",
 "leagues": 38,
 "results": {
 "added": 2823,

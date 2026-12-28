@@ -1,483 +1,5 @@
 [
 {
-"home": "Crystal Palace",
-"away": "Arsenal",
-"div": "E0",
-"country": "England",
-"league": "Premier League",
-"kickoff": "2026-12-27T19:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.12326730701136308,
-"D": 0.19285909319254235,
-"A": 0.6838735997960946,
-"over25": 0.5989953133673441
-},
-"xg": {
-"home": 0.8546044408340238,
-"away": 2.246171911957092,
-"rho": -0.057705392930313015,
-"sd_home": 0.1473872826815843,
-"sd_away": 0.13309408426088057
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "low",
-"rejected": [],
-"best": [
-{
-"label": "Away or draw",
-"odds": 1.1050080775444266,
-"p": 0.876732692988637,
-"p_market": 0.8723449360315297
-},
-{
-"label": "Home or away",
-"odds": 1.194312796208531,
-"p": 0.8071409068074578,
-"p_market": 0.8076112421559623
-},
-{
-"label": "Away win",
-"odds": 1.44,
-"p": 0.6838735997960946,
-"p_market": 0.6799561781874919
-}
-]
-},
-{
-"home": "Altrincham",
-"away": "Barrow",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.3599077890996854,
-"D": 0.26557000130451974,
-"A": 0.3745222095957948,
-"over25": 0.5488463212084733
-},
-"xg": {
-"home": 1.4225137950537166,
-"away": 1.4551315061807082,
-"rho": -0.07190104347107178,
-"sd_home": 0.13761811502186747,
-"sd_away": 0.13951624715958838
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or away",
-"odds": 1.2495,
-"p": 0.7344299986954802,
-"p_market": 0.7422593113390588
-},
-{
-"label": "Away or draw",
-"odds": 1.4411764705882355,
-"p": 0.6400922109003145,
-"p_market": 0.6369032537473999
-},
-{
-"label": "Home or draw",
-"odds": 1.4752066115702478,
-"p": 0.6254777904042051,
-"p_market": 0.6208374349135415
-}
-]
-},
-{
-"home": "Carlisle",
-"away": "Hartlepool",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.7150888037353271,
-"D": 0.1795708266117564,
-"A": 0.10534036965291634,
-"over25": 0.6028117388365
-},
-"xg": {
-"home": 2.330208808158763,
-"away": 0.7882757033368781,
-"rho": -0.05077752508772587,
-"sd_home": 0.12938964992061994,
-"sd_away": 0.1375525159926838
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or draw",
-"odds": 1.0390625,
-"p": 0.8946596303470835,
-"p_market": 0.8971028133299334
-},
-{
-"label": "Home or away",
-"odds": 1.1296715741789356,
-"p": 0.8204291733882435,
-"p_market": 0.8277013918292703
-},
-{
-"label": "Home win",
-"odds": 1.33,
-"p": 0.7150888037353271,
-"p_market": 0.7248042051592035
-}
-]
-},
-{
-"home": "Fylde",
-"away": "Gateshead",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.7029729174739924,
-"D": 0.1802611483380464,
-"A": 0.11676593418796119,
-"over25": 0.6940253176144965
-},
-"xg": {
-"home": 2.5764901847315334,
-"away": 1.0054901048564227,
-"rho": -0.12362559402497941,
-"sd_home": 0.1478593111182501,
-"sd_away": 0.15321951165636077
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or draw",
-"odds": 1.0572831423895255,
-"p": 0.8832340658120388,
-"p_market": 0.8857715330554503
-},
-{
-"label": "Home or away",
-"odds": 1.138755980861244,
-"p": 0.8197388516619536,
-"p_market": 0.8239915176475725
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.36,
-"p": 0.7069941562047467,
-"p_market": 0.7125857191089331
-}
-]
-},
-{
-"home": "Halifax",
-"away": "Scunthorpe",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.5888208840211233,
-"D": 0.2132228043318935,
-"A": 0.19795631164698313,
-"over25": 0.647627646241493
-},
-"xg": {
-"home": 2.149720958260677,
-"away": 1.1856793415879752,
-"rho": -0.05392203489275897,
-"sd_home": 0.13535341956117367,
-"sd_away": 0.14136443403421667
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or draw",
-"odds": 1.1611888111888113,
-"p": 0.8020436883530169,
-"p_market": 0.7958489836798871
-},
-{
-"label": "Home or away",
-"odds": 1.1690721649484537,
-"p": 0.7867771956681064,
-"p_market": 0.7903288614557884
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.44,
-"p": 0.660961964401518,
-"p_market": 0.6674899381774677
-}
-]
-},
-{
-"home": "Hornchurch",
-"away": "Boreham Wood",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.1775548300804569,
-"D": 0.20966410700398627,
-"A": 0.6127810629155568,
-"over25": 0.607397738170176
-},
-"xg": {
-"home": 1.043438689363203,
-"away": 2.09641642022864,
-"rho": -0.02864660810530998,
-"sd_home": 0.16683083470968893,
-"sd_away": 0.1484264051371947
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Away or draw",
-"odds": 1.135273368606702,
-"p": 0.8224451699195431,
-"p_market": 0.812755735682653
-},
-{
-"label": "Home or away",
-"odds": 1.1639209225700164,
-"p": 0.7903358929960137,
-"p_market": 0.7922980153936197
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.57,
-"p": 0.6208119228118786,
-"p_market": 0.6090604904807742
-}
-]
-},
-{
-"home": "Sutton",
-"away": "Southend",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.23169652584903688,
-"D": 0.2379863280475892,
-"A": 0.5303171461033739,
-"over25": 0.5699868790310305
-},
-"xg": {
-"home": 1.1405868324361381,
-"away": 1.8291183281917562,
-"rho": -0.041938984450606266,
-"sd_home": 0.14041891120672004,
-"sd_away": 0.1296083630382517
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Away or draw",
-"odds": 1.2162162162162162,
-"p": 0.7683034741509631,
-"p_market": 0.7610718598562132
-},
-{
-"label": "Home or away",
-"odds": 1.210909090909091,
-"p": 0.7620136719524108,
-"p_market": 0.7645554996186034
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.67,
-"p": 0.5832914182927084,
-"p_market": 0.5690045351285498
-}
-]
-},
-{
-"home": "Tamworth",
-"away": "Kidderminster",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.3866813102914486,
-"D": 0.2711307075806126,
-"A": 0.34218798212793883,
-"over25": 0.5360573207775752
-},
-"xg": {
-"home": 1.4608487124223875,
-"away": 1.3623487823678981,
-"rho": -0.08401047284822023,
-"sd_home": 0.1550919290873107,
-"sd_away": 0.16090169226736115
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or away",
-"odds": 1.2564356435643564,
-"p": 0.7288692924193874,
-"p_market": 0.7353181178895463
-},
-{
-"label": "Home or draw",
-"odds": 1.3895652173913042,
-"p": 0.6578120178720612,
-"p_market": 0.6600099841974836
-},
-{
-"label": "Away or draw",
-"odds": 1.5049180327868854,
-"p": 0.6133186897085514,
-"p_market": 0.6046718979129699
-}
-]
-},
-{
-"home": "Woking",
-"away": "Yeovil",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.4164725455754536,
-"D": 0.2442125815644011,
-"A": 0.3393148728601452,
-"over25": 0.6172829410180859
-},
-"xg": {
-"home": 1.6835148716858006,
-"away": 1.5030430262104715,
-"rho": -0.049608655528028574,
-"sd_home": 0.1372352428131094,
-"sd_away": 0.13811452656113318
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or away",
-"odds": 1.2122448979591838,
-"p": 0.7557874184355988,
-"p_market": 0.762880179894424
-},
-{
-"label": "Home or draw",
-"odds": 1.3865546218487395,
-"p": 0.6606851271398547,
-"p_market": 0.6609131717431884
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.5,
-"p": 0.6306970119126161,
-"p_market": 0.6379213858088063
-}
-]
-},
-{
-"home": "Worthing",
-"away": "Aldershot",
-"div": "EC",
-"country": "England",
-"league": "National League",
-"kickoff": "2026-12-28T15:00:00+00:00",
-"sufficient": true,
-"reason": null,
-"probs": {
-"H": 0.585869772996445,
-"D": 0.2187026495251248,
-"A": 0.19542757747843012,
-"over25": 0.6650814869256974
-},
-"xg": {
-"home": 2.2000021077131424,
-"away": 1.2251572035188956,
-"rho": -0.10430314042412435,
-"sd_home": 0.15476964528986054,
-"sd_away": 0.15494734355457052
-},
-"odds_observed_at": "2026-12-25T17:00:00+00:00",
-"risk": "reject",
-"rejected": [
-"Lower divisions are excluded by the tested policy"
-],
-"best": [
-{
-"label": "Home or draw",
-"odds": 1.1508771929824562,
-"p": 0.8045724225215698,
-"p_market": 0.8085774482478707
-},
-{
-"label": "Home or away",
-"odds": 1.180327868852459,
-"p": 0.7812973504748751,
-"p_market": 0.7879530572836183
-},
-{
-"label": "Over 2.5 goals",
-"odds": 1.4,
-"p": 0.6783138373827344,
-"p_market": 0.6894029905975132
-}
-]
-},
-{
 "home": "Maritimo",
 "away": "Sp Braga",
 "div": "P1",
@@ -612,6 +134,150 @@
 "odds": 1.08,
 "p": 0.9113808634460733,
 "p_market": 0.9124358161742749
+}
+]
+},
+{
+"home": "Forest Green",
+"away": "Solihull",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2026-12-29T19:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5629019897183495,
+"D": 0.22453430122563897,
+"A": 0.21256370905601146,
+"over25": 0.6566125307637262
+},
+"xg": {
+"home": 2.1223549000594875,
+"away": 1.2588341464356998,
+"rho": -0.09693020079142371,
+"sd_home": 0.13048674601661625,
+"sd_away": 0.1377134200750881
+},
+"odds_observed_at": "2026-12-25T17:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1781305114638447,
+"p": 0.7874362909439885,
+"p_market": 0.7876286862397817
+},
+{
+"label": "Home or away",
+"odds": 1.1866551126516465,
+"p": 0.7754656987743609,
+"p_market": 0.7817914122056508
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.44,
+"p": 0.6698995912348753,
+"p_market": 0.6674899381774677
+}
+]
+},
+{
+"home": "Boston Utd",
+"away": "Harrogate",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2026-12-29T19:45:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.24042261637219342,
+"D": 0.248513351331447,
+"A": 0.5110640322963595,
+"over25": 0.5478583367883357
+},
+"xg": {
+"home": 1.1303324049059011,
+"away": 1.7430779106052248,
+"rho": -0.05493322395924003,
+"sd_home": 0.14028888946612061,
+"sd_away": 0.1373726836740943
+},
+"odds_observed_at": "2026-12-25T17:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.2220183486238534,
+"p": 0.7595773836278066,
+"p_market": 0.7546354850346042
+},
+{
+"label": "Home or away",
+"odds": 1.2220183486238534,
+"p": 0.751486648668553,
+"p_market": 0.7546354850346042
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.73,
+"p": 0.5610192874825087,
+"p_market": 0.5500617586076528
+}
+]
+},
+{
+"home": "Wealdstone",
+"away": "Eastleigh",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2026-12-29T19:45:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5459231163827544,
+"D": 0.2373829735670236,
+"A": 0.2166939100502221,
+"over25": 0.586972283858536
+},
+"xg": {
+"home": 1.908394725724885,
+"away": 1.137324596353349,
+"rho": -0.07295286906478023,
+"sd_home": 0.1338113702102423,
+"sd_away": 0.13589725658496218
+},
+"odds_observed_at": "2026-12-25T17:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1745454545454546,
+"p": 0.7833060899497779,
+"p_market": 0.7881649853768955
+},
+{
+"label": "Home or away",
+"odds": 1.2017241379310344,
+"p": 0.7626170264329765,
+"p_market": 0.7696995415031158
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.6003478126007199,
+"p_market": 0.5891152379885477
 }
 ]
 }

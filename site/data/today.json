@@ -1,14 +1,14 @@
 {
 "slip": {
 "id": 9,
-"created_at": "2026-12-29T15:25:48.229097+00:00",
+"created_at": "2026-12-29T21:24:33.853975+00:00",
 "status": "WAIT FOR LINEUP CONFIRMATION",
 "met": true,
 "model_version": "v20261222-0720",
-"date": "2026-12-29",
-"prediction_time": "2026-12-29T20:55:47.980761+05:30",
+"date": "2026-12-30",
+"prediction_time": "2026-12-30T02:54:33.599088+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 44,
+"matches_analysed": 14,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -20,30 +20,28 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 17,
-"rejections": {
-"Lower divisions are excluded by the tested policy": 27
-},
+"matches_qualified": 14,
+"rejections": {},
 "selections": [
 {
-"fixture_id": 1,
+"fixture_id": 6,
 "div": "E0",
 "country": "England",
 "league": "Premier League",
-"home": "Hull",
-"away": "Leeds",
-"kickoff": "2026-12-29T19:30:00+00:00",
-"kickoff_local": "2026-12-30 01:00",
-"market": "X2",
+"home": "Fulham",
+"away": "Arsenal",
+"kickoff": "2026-12-30T19:30:00+00:00",
+"kickoff_local": "2026-12-31 01:00",
+"market": "12",
 "line": null,
-"label": "Away or draw",
-"odds": 1.2,
+"label": "Home or away",
+"odds": 1.21875,
 "dutched": true,
 "bookmaker": "bet365",
 "odds_observed_at": "2026-12-29T13:00:00+00:00",
-"p": 0.8033673703474891,
-"p_market": 0.8035837726012895,
-"sigma": 0.021148718800895718,
+"p": 0.7870631216910857,
+"p_market": 0.7883644110408845,
+"sigma": 0.014801986075050134,
 "risk": {
 "level": "low",
 "score": 15,
@@ -63,27 +61,27 @@
 "lineups_confirmed": false
 },
 "evidence": [
-"Expected goals 0.90 v 1.63",
-"Elo 1779 v 1931",
-"Points per game over the last 10: 1.6 v 1.7",
-"Bookmaker's margin-free estimate 80.4% against 80.3% here"
+"Expected goals 0.82 v 2.04",
+"Elo 1821 v 2126",
+"Points per game over the last 10: 0.8 v 2.0",
+"Bookmaker's margin-free estimate 78.8% against 78.7% here"
 ],
-"failure": "Hull win (20% likely)"
+"failure": "The match is drawn (21% likely)"
 }
 ],
 "summary": {
 "legs": 1,
-"odds": 1.2,
-"prob": 0.8033673703474891,
-"prob_lose": 0.19663262965251094,
-"conservative": 0.7822186515465933,
+"odds": 1.21875,
+"prob": 0.7870631216910857,
+"prob_lose": 0.21293687830891428,
+"conservative": 0.7722611356160356,
 "interval": [
-0.7582573469566865,
-0.8414797996897084
+0.7563805791190203,
+0.8145763518794615
 ],
-"breakeven": 0.8333333333333334,
-"ev": -0.035959155583013214,
-"worst_case": 0.7610699327456977,
+"breakeven": 0.8205128205128205,
+"ev": -0.04076682043898927,
+"worst_case": 0.7574591495409855,
 "proven_optimal": true,
 "odds_verified_at": "2026-12-29T13:00:00+00:00",
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
@@ -129,7 +127,7 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2026-12-29T15:25:49.041085+00:00",
+"updated": "2026-12-29T21:24:34.075212+00:00",
 "leagues": 38,
 "results": {
 "added": 2927,

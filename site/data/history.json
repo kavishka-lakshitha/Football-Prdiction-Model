@@ -605,15 +605,15 @@
 }
 },
 {
-"id": 8,
-"created_at": "2026-12-28T23:53:34.169858+00:00",
-"status": "INSUFFICIENT DATA",
-"met": false,
+"id": 9,
+"created_at": "2026-12-29T15:25:48.229097+00:00",
+"status": "WAIT FOR LINEUP CONFIRMATION",
+"met": true,
 "model_version": "v20261222-0720",
 "date": "2026-12-29",
-"prediction_time": "2026-12-29T05:23:34.168485+05:30",
+"prediction_time": "2026-12-29T20:55:47.980761+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 3,
+"matches_analysed": 44,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -625,12 +625,75 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 0,
+"matches_qualified": 17,
 "rejections": {
-"Lower divisions are excluded by the tested policy": 3,
-"Bookmaker price is too old": 3
+"Lower divisions are excluded by the tested policy": 27
 },
-"reason": "Every fixture was rejected by the data-quality checks.",
-"selections": []
+"selections": [
+{
+"fixture_id": 1,
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"home": "Hull",
+"away": "Leeds",
+"kickoff": "2026-12-29T19:30:00+00:00",
+"kickoff_local": "2026-12-30 01:00",
+"market": "X2",
+"line": null,
+"label": "Away or draw",
+"odds": 1.2,
+"dutched": true,
+"bookmaker": "bet365",
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"p": 0.8033673703474891,
+"p_market": 0.8035837726012895,
+"sigma": 0.021148718800895718,
+"risk": {
+"level": "low",
+"score": 15,
+"factors": [
+{
+"name": "Injuries unknown",
+"points": 10,
+"detail": "No injury feed connected"
+},
+{
+"name": "Lineups unconfirmed",
+"points": 5,
+"detail": "Published about an hour before kick-off"
+}
+],
+"reject": [],
+"lineups_confirmed": false
+},
+"evidence": [
+"Expected goals 0.90 v 1.63",
+"Elo 1779 v 1931",
+"Points per game over the last 10: 1.6 v 1.7",
+"Bookmaker's margin-free estimate 80.4% against 80.3% here"
+],
+"failure": "Hull win (20% likely)"
+}
+],
+"summary": {
+"legs": 1,
+"odds": 1.2,
+"prob": 0.8033673703474891,
+"prob_lose": 0.19663262965251094,
+"conservative": 0.7822186515465933,
+"interval": [
+0.7582573469566865,
+0.8414797996897084
+],
+"breakeven": 0.8333333333333334,
+"ev": -0.035959155583013214,
+"worst_case": 0.7610699327456977,
+"proven_optimal": true,
+"odds_verified_at": "2026-12-29T13:00:00+00:00",
+"correlation": "One selection per match; residual dependence between matches measured near zero in testing"
+},
+"bookmaker": "bet365 (reference, verify on 1xBet)",
+"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
 }
 ]

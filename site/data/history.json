@@ -694,7 +694,19 @@
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
-"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
+"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off.",
+"result": {
+"kind": "settled",
+"at": "2026-12-31T14:53:17.135993+00:00",
+"result": "won",
+"gross_return": 1.2,
+"legs": [
+{
+"outcome": "win",
+"score": "0-5"
+}
+]
+}
 },
 {
 "id": 9,
@@ -784,16 +796,28 @@
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
-"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
+"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off.",
+"result": {
+"kind": "settled",
+"at": "2026-12-31T14:53:17.136944+00:00",
+"result": "won",
+"gross_return": 1.21875,
+"legs": [
+{
+"outcome": "win",
+"score": "1-2"
+}
+]
+}
 },
 {
-"id": 10,
-"created_at": "2026-12-30T20:50:47.005564+00:00",
+"id": 11,
+"created_at": "2026-12-31T14:53:17.184316+00:00",
 "status": "INSUFFICIENT DATA",
 "met": false,
 "model_version": "v20261222-0720",
 "date": "2026-12-31",
-"prediction_time": "2026-12-31T02:20:47.003942+05:30",
+"prediction_time": "2026-12-31T20:23:17.183113+05:30",
 "timezone": "Asia/Colombo",
 "matches_analysed": 0,
 "settings": {

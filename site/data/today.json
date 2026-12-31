@@ -1,12 +1,12 @@
 {
 "slip": {
-"id": 10,
-"created_at": "2026-12-30T20:50:47.005564+00:00",
+"id": 11,
+"created_at": "2026-12-31T14:53:17.184316+00:00",
 "status": "INSUFFICIENT DATA",
 "met": false,
 "model_version": "v20261222-0720",
 "date": "2026-12-31",
-"prediction_time": "2026-12-31T02:20:47.003942+05:30",
+"prediction_time": "2026-12-31T20:23:17.183113+05:30",
 "timezone": "Asia/Colombo",
 "matches_analysed": 0,
 "settings": {
@@ -27,9 +27,9 @@
 },
 "record": {
 "met": {
-"settled": 3,
-"won": 2,
-"profit": -0.57
+"settled": 5,
+"won": 4,
+"profit": -0.16
 },
 "other": {
 "settled": 2,
@@ -63,11 +63,11 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2026-12-30T20:50:47.010716+00:00",
+"updated": "2026-12-31T14:53:17.193824+00:00",
 "leagues": 38,
 "results": {
-"added": 2927,
-"state_to": "2026-12-28"
+"added": 2985,
+"state_to": "2026-12-30"
 },
 "fixtures": {
 "received": 58,

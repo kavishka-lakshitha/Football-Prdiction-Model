@@ -1,1 +1,4704 @@
-[]
+[
+{
+"home": "Millwall",
+"away": "Wolves",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T12:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2684656754138635,
+"D": 0.27002619282084467,
+"A": 0.4615081317652918,
+"over25": 0.49191519521829014
+},
+"xg": {
+"home": 1.111750980186198,
+"away": 1.5296579873461886,
+"rho": -0.0627671892705174,
+"sd_home": 0.13430383438347537,
+"sd_away": 0.14041715925053033
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "high",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.2927927927927927,
+"p": 0.7315343245861365,
+"p_market": 0.728560509574373
+},
+{
+"label": "Home or away",
+"odds": 1.2788990825688074,
+"p": 0.7299738071791553,
+"p_market": 0.7368166206231853
+},
+{
+"label": "Home handicap +0.5",
+"odds": 1.75,
+"p": 0.5384918682360436,
+"p_market": 0.5430497056493865
+}
+]
+},
+{
+"home": "Birmingham",
+"away": "Portsmouth",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5525518927064297,
+"D": 0.2470873585957222,
+"A": 0.20036074869784806,
+"over25": 0.48512702012814113
+},
+"xg": {
+"home": 1.6934405330331455,
+"away": 0.9207536278177896,
+"rho": -0.029176776859979287,
+"sd_home": 0.1288719883441666,
+"sd_away": 0.13675157677946415
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1887884267631101,
+"p": 0.7996392513021519,
+"p_market": 0.798674688419141
+},
+{
+"label": "Home or away",
+"odds": 1.2495987158908506,
+"p": 0.7529126414042777,
+"p_market": 0.7589270142539515
+},
+{
+"label": "Home win",
+"odds": 1.73,
+"p": 0.5525518927064297,
+"p_market": 0.5576017026730926
+}
+]
+},
+{
+"home": "Bristol City",
+"away": "West Ham",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.16724785501913428,
+"D": 0.2409123013809169,
+"A": 0.5918398435999488,
+"over25": 0.5305487326812396
+},
+"xg": {
+"home": 0.9136538346617833,
+"away": 1.8863658393122933,
+"rho": -0.0977835865745547,
+"sd_home": 0.13745122170225782,
+"sd_away": 0.13405626812982105
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.1504587155963302,
+"p": 0.8327521449808657,
+"p_market": 0.8286551593428507
+},
+{
+"label": "Home or away",
+"odds": 1.2554347826086956,
+"p": 0.7590876986190831,
+"p_market": 0.7583385985335338
+},
+{
+"label": "Away win",
+"odds": 1.65,
+"p": 0.5918398435999488,
+"p_market": 0.5869937578763846
+}
+]
+},
+{
+"home": "Derby",
+"away": "Blackburn",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4115306882437204,
+"D": 0.28171355502152107,
+"A": 0.3067557567347585,
+"over25": 0.48192783094867453
+},
+"xg": {
+"home": 1.4127823216984388,
+"away": 1.188642345434241,
+"rho": -0.07970620515492689,
+"sd_home": 0.13369062134124748,
+"sd_away": 0.13538604477907176
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3018867924528301,
+"p": 0.7182864449784789,
+"p_market": 0.726362027576599
+},
+{
+"label": "Home or draw",
+"odds": 1.3719298245614036,
+"p": 0.6932442432652415,
+"p_market": 0.6875792677616519
+},
+{
+"label": "Away or draw",
+"odds": 1.59375,
+"p": 0.5884693117562796,
+"p_market": 0.5860587046617491
+}
+]
+},
+{
+"home": "Middlesbrough",
+"away": "Preston",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.7485566391008882,
+"D": 0.15791993233724536,
+"A": 0.09352342856186645,
+"over25": 0.6218232672972386
+},
+"xg": {
+"home": 2.4581277075464403,
+"away": 0.7502570207991879,
+"rho": -0.004387640074939756,
+"sd_home": 0.12665719024159033,
+"sd_away": 0.13704350246805433
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0602836879432624,
+"p": 0.9064765714381335,
+"p_market": 0.9060789423509498
+},
+{
+"label": "Home or away",
+"odds": 1.1359223300970873,
+"p": 0.8420800676627547,
+"p_market": 0.8478676498638229
+},
+{
+"label": "Home win",
+"odds": 1.3,
+"p": 0.7485566391008882,
+"p_market": 0.7539465922147727
+}
+]
+},
+{
+"home": "Norwich",
+"away": "Lincoln",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5916218693294311,
+"D": 0.22873755899096174,
+"A": 0.17964057167960717,
+"over25": 0.5506897800366118
+},
+"xg": {
+"home": 1.9200436159989815,
+"away": 0.9655337428563037,
+"rho": -0.050002333436328004,
+"sd_home": 0.13162641682717655,
+"sd_away": 0.13326215904497185
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1611888111888113,
+"p": 0.8203594283203928,
+"p_market": 0.8201546760523873
+},
+{
+"label": "Home or away",
+"odds": 1.2235649546827794,
+"p": 0.7712624410090383,
+"p_market": 0.7777849654588505
+},
+{
+"label": "Home win",
+"odds": 1.62,
+"p": 0.5916218693294311,
+"p_market": 0.5979396415112378
+}
+]
+},
+{
+"home": "Southampton",
+"away": "Cardiff",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.498379603800594,
+"D": 0.2313683974073164,
+"A": 0.27025199879208966,
+"over25": 0.7057842769877436
+},
+"xg": {
+"home": 2.1109910541109698,
+"away": 1.5377423326370858,
+"rho": -0.12930194743009144,
+"sd_home": 0.12888848009384493,
+"sd_away": 0.12854349202468632
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2229755178907722,
+"p": 0.7686316025926836,
+"p_market": 0.7762268280236095
+},
+{
+"label": "Home or draw",
+"odds": 1.3029950083194675,
+"p": 0.7297480012079104,
+"p_market": 0.7270542632789584
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.33,
+"p": 0.7186112251077759,
+"p_market": 0.7342909853214628
+}
+]
+},
+{
+"home": "Swansea",
+"away": "Charlton",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6175813285082126,
+"D": 0.22714979482912345,
+"A": 0.15526887666266395,
+"over25": 0.5479777835828634
+},
+"xg": {
+"home": 1.9770426410742679,
+"away": 0.8968897128827923,
+"rho": -0.08161836926775713,
+"sd_home": 0.1323547556576951,
+"sd_away": 0.13659512841946472
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1142095914742451,
+"p": 0.844731123337336,
+"p_market": 0.849050174866462
+},
+{
+"label": "Home or away",
+"odds": 1.2084478021978022,
+"p": 0.7728502051708765,
+"p_market": 0.7824256386436559
+},
+{
+"label": "Home win",
+"odds": 1.53,
+"p": 0.6175813285082126,
+"p_market": 0.6314758135101178
+}
+]
+},
+{
+"home": "Watford",
+"away": "QPR",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3210925389047124,
+"D": 0.27933758181691876,
+"A": 0.3995698792783689,
+"over25": 0.515533054285229
+},
+"xg": {
+"home": 1.283021806541844,
+"away": 1.4545472181812134,
+"rho": -0.10058472517366977,
+"sd_home": 0.13451418817894698,
+"sd_away": 0.1304934001099415
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2980952380952382,
+"p": 0.7206624181830813,
+"p_market": 0.7270474555902181
+},
+{
+"label": "Away or draw",
+"odds": 1.3895652173913042,
+"p": 0.6789074610952877,
+"p_market": 0.6768651598493876
+},
+{
+"label": "Home or draw",
+"odds": 1.5650793650793648,
+"p": 0.6004301207216312,
+"p_market": 0.5960873845603942
+}
+]
+},
+{
+"home": "West Brom",
+"away": "Stoke",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.43869182062345374,
+"D": 0.28125368065524536,
+"A": 0.280054498721301,
+"over25": 0.45496949489966015
+},
+"xg": {
+"home": 1.4147181348691573,
+"away": 1.0805389537451673,
+"rho": -0.06148814579173739,
+"sd_home": 0.13400437629109407,
+"sd_away": 0.1360429486358682
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.3357142857142856,
+"p": 0.719945501278699,
+"p_market": 0.7079886988747719
+},
+{
+"label": "Home or away",
+"odds": 1.3037037037037036,
+"p": 0.7187463193447547,
+"p_market": 0.7261355016472684
+},
+{
+"label": "Away or draw",
+"odds": 1.6484848484848482,
+"p": 0.5613081793765464,
+"p_market": 0.5658757994779594
+}
+]
+},
+{
+"home": "Wrexham",
+"away": "Bolton",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.49654030633871854,
+"D": 0.2692791714527027,
+"A": 0.23418052220857888,
+"over25": 0.48531645768773385
+},
+"xg": {
+"home": 1.592012848860898,
+"away": 1.0229368821094098,
+"rho": -0.07845611352645203,
+"sd_home": 0.1320876440683119,
+"sd_away": 0.13457835571705354
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2356746765249538,
+"p": 0.7658194777914212,
+"p_market": 0.765320456407623
+},
+{
+"label": "Home or away",
+"odds": 1.2820998278829603,
+"p": 0.7307208285472975,
+"p_market": 0.736652117388335
+},
+{
+"label": "Away handicap +0.5",
+"odds": 1.9,
+"p": 0.5034596936644484,
+"p_market": 0.5068742406179877
+}
+]
+},
+{
+"home": "AFC Wimbledon",
+"away": "Peterboro",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3082417801794311,
+"D": 0.2778546636735054,
+"A": 0.4139035561470636,
+"over25": 0.5301027644060661
+},
+"xg": {
+"home": 1.2823609384464338,
+"away": 1.5157802651173606,
+"rho": -0.11358450724244973,
+"sd_home": 0.13671142410677123,
+"sd_away": 0.13389788390133953
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2857142857142858,
+"p": 0.7221453363264947,
+"p_market": 0.7295541604070506
+},
+{
+"label": "Away or draw",
+"odds": 1.3539823008849556,
+"p": 0.691758219820569,
+"p_market": 0.6908530310838046
+},
+{
+"label": "Home or draw",
+"odds": 1.59375,
+"p": 0.5860964438529366,
+"p_market": 0.5795928085091446
+}
+]
+},
+{
+"home": "Barnsley",
+"away": "Notts County",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.35410921880844565,
+"D": 0.27728235254939215,
+"A": 0.36860842864216226,
+"over25": 0.5480378530311142
+},
+"xg": {
+"home": 1.4209168204199685,
+"away": 1.4532600251539967,
+"rho": -0.12131084913467921,
+"sd_home": 0.13748232483037137,
+"sd_away": 0.13308201955524662
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.287378640776699,
+"p": 0.7227176474506078,
+"p_market": 0.7290504729498666
+},
+{
+"label": "Away or draw",
+"odds": 1.457142857142857,
+"p": 0.6458907811915544,
+"p_market": 0.6392511025439922
+},
+{
+"label": "Home or draw",
+"odds": 1.4733333333333332,
+"p": 0.6313915713578377,
+"p_market": 0.6316984245061414
+}
+]
+},
+{
+"home": "Blackpool",
+"away": "Doncaster",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3102911379071109,
+"D": 0.2777114704316081,
+"A": 0.41199739166128085,
+"over25": 0.5300574103817257
+},
+"xg": {
+"home": 1.2866567139405367,
+"away": 1.5112943069364866,
+"rho": -0.11226843429156032,
+"sd_home": 0.13632616824902383,
+"sd_away": 0.135025654088185
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2857142857142858,
+"p": 0.7222885295683917,
+"p_market": 0.7295541604070506
+},
+{
+"label": "Away or draw",
+"odds": 1.3539823008849556,
+"p": 0.689708862092889,
+"p_market": 0.6908530310838046
+},
+{
+"label": "Home or draw",
+"odds": 1.59375,
+"p": 0.588002608338719,
+"p_market": 0.5795928085091446
+}
+]
+},
+{
+"home": "Bromley",
+"away": "Stevenage",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.29389598071584416,
+"D": 0.2995913779156411,
+"A": 0.4065126413685147,
+"over25": 0.4393909204240701
+},
+"xg": {
+"home": 1.1003839672756401,
+"away": 1.3345493064014369,
+"rho": -0.10747641125813291,
+"sd_home": 0.14015276809112154,
+"sd_away": 0.142146811302624
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.3381818181818181,
+"p": 0.7061040192841559,
+"p_market": 0.7073907905241961
+},
+{
+"label": "Home or away",
+"odds": 1.3381818181818181,
+"p": 0.7004086220843588,
+"p_market": 0.7073907905241961
+},
+{
+"label": "Home or draw",
+"odds": 1.6,
+"p": 0.5934873586314853,
+"p_market": 0.585218418951608
+}
+]
+},
+{
+"home": "Leyton Orient",
+"away": "Oxford",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3480294782414489,
+"D": 0.2756421522342734,
+"A": 0.3763283695242778,
+"over25": 0.5292897625323827
+},
+"xg": {
+"home": 1.3661902142284195,
+"away": 1.4285435399886286,
+"rho": -0.09513865952746477,
+"sd_home": 0.13569084405503723,
+"sd_away": 0.13870766445204374
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2745098039215685,
+"p": 0.7243578477657266,
+"p_market": 0.7316029453097115
+},
+{
+"label": "Away or draw",
+"odds": 1.440677966101695,
+"p": 0.6519705217585512,
+"p_market": 0.6419073084728981
+},
+{
+"label": "Home or draw",
+"odds": 1.4733333333333332,
+"p": 0.6236716304757224,
+"p_market": 0.6264897462173904
+}
+]
+},
+{
+"home": "Reading",
+"away": "Milton Keynes Dons",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.521605590147752,
+"D": 0.259255135161146,
+"A": 0.21913927469110195,
+"over25": 0.576214108304105
+},
+"xg": {
+"home": 1.8490126718276594,
+"away": 1.1483367990057591,
+"rho": -0.15040871057257688,
+"sd_home": 0.13239779614250902,
+"sd_away": 0.13232485431181004
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2,
+"p": 0.7808607253088979,
+"p_market": 0.7854609232295263
+},
+{
+"label": "Home or away",
+"odds": 1.2599999999999998,
+"p": 0.7407448648388539,
+"p_market": 0.7468877597840813
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.67,
+"p": 0.5895486954975749,
+"p_market": 0.5690045351285498
+}
+]
+},
+{
+"home": "Sheffield Weds",
+"away": "Huddersfield",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2816963607133893,
+"D": 0.2578265840628906,
+"A": 0.46047705522372007,
+"over25": 0.549509360263966
+},
+"xg": {
+"home": 1.2393671405260744,
+"away": 1.6411266858627978,
+"rho": -0.06417103699916998,
+"sd_home": 0.140311187565481,
+"sd_away": 0.13124127382960638
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2495238095238095,
+"p": 0.7421734159371094,
+"p_market": 0.7479819215382624
+},
+{
+"label": "Away or draw",
+"odds": 1.3061946902654866,
+"p": 0.7183036392866107,
+"p_market": 0.7139311319326064
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.7,
+"p": 0.5626829764865696,
+"p_market": 0.5578476444686541
+}
+]
+},
+{
+"home": "Wigan",
+"away": "Bradford",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.29027819877440514,
+"D": 0.2826139513204342,
+"A": 0.4271078499051607,
+"over25": 0.4210063162400061
+},
+"xg": {
+"home": 1.041649080218019,
+"away": 1.3229155330840372,
+"rho": -0.027138170691543548,
+"sd_home": 0.14275937385730988,
+"sd_away": 0.13741552649941352
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3037037037037036,
+"p": 0.7173860486795658,
+"p_market": 0.7261355016472684
+},
+{
+"label": "Away or draw",
+"odds": 1.3357142857142856,
+"p": 0.7097218012255949,
+"p_market": 0.7079886988747719
+},
+{
+"label": "Home or draw",
+"odds": 1.6484848484848482,
+"p": 0.5728921500948394,
+"p_market": 0.5658757994779594
+}
+]
+},
+{
+"home": "Wycombe",
+"away": "Leicester",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2987264323718189,
+"D": 0.2681388490214199,
+"A": 0.43313471860676117,
+"over25": 0.5828849821714306
+},
+"xg": {
+"home": 1.359639126966683,
+"away": 1.667603919951657,
+"rho": -0.1340338888782913,
+"sd_home": 0.13205531293273468,
+"sd_away": 0.13903016621776348
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2695238095238095,
+"p": 0.7318611509785801,
+"p_market": 0.7384682402459688
+},
+{
+"label": "Away or draw",
+"odds": 1.331858407079646,
+"p": 0.701273567628181,
+"p_market": 0.7021816192839263
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.6,
+"p": 0.5962466052733056,
+"p_market": 0.5979752210368053
+}
+]
+},
+{
+"home": "Accrington",
+"away": "Shrewsbury",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.48545789280551177,
+"D": 0.26680586496594727,
+"A": 0.24773624222854096,
+"over25": 0.4859517103205613
+},
+"xg": {
+"home": 1.5660263857642027,
+"away": 1.0514630824010496,
+"rho": -0.05874554323003159,
+"sd_home": 0.13300454857228464,
+"sd_away": 0.13997966363975414
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2522935779816513,
+"p": 0.752263757771459,
+"p_market": 0.747730478816556
+},
+{
+"label": "Home or away",
+"odds": 1.2648648648648648,
+"p": 0.7331941350340527,
+"p_market": 0.7399725222669693
+},
+{
+"label": "Away or draw",
+"odds": 1.7746478873239437,
+"p": 0.5145421071944882,
+"p_market": 0.5122969989164748
+}
+]
+},
+{
+"home": "Colchester",
+"away": "Rotherham",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.41557572443908847,
+"D": 0.28505084127621505,
+"A": 0.29937343428469654,
+"over25": 0.4644568427146942
+},
+"xg": {
+"home": 1.3890754731078947,
+"away": 1.1432709333775462,
+"rho": -0.07718830202884615,
+"sd_home": 0.1357063281287737,
+"sd_away": 0.142938957377147
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3018867924528301,
+"p": 0.7149491587237851,
+"p_market": 0.7204619749787157
+},
+{
+"label": "Home or draw",
+"odds": 1.3553571428571427,
+"p": 0.7006265657153035,
+"p_market": 0.6905209790546754
+},
+{
+"label": "Away or draw",
+"odds": 1.5714285714285714,
+"p": 0.5844242755609116,
+"p_market": 0.5890170459666088
+}
+]
+},
+{
+"home": "Crewe",
+"away": "Oldham",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3886190429674921,
+"D": 0.28588414463859163,
+"A": 0.3254968123939162,
+"over25": 0.5016251302231789
+},
+"xg": {
+"home": 1.4086461029867259,
+"away": 1.2720108395192038,
+"rho": -0.11130611720533314,
+"sd_home": 0.1397081018586783,
+"sd_away": 0.14045908485714267
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2923076923076922,
+"p": 0.7141158553614083,
+"p_market": 0.7222270776295794
+},
+{
+"label": "Home or draw",
+"odds": 1.3894736842105262,
+"p": 0.6745031876060837,
+"p_market": 0.6686803616682269
+},
+{
+"label": "Away or draw",
+"odds": 1.5147540983606558,
+"p": 0.6113809570325078,
+"p_market": 0.6090925607021936
+}
+]
+},
+{
+"home": "Grimsby",
+"away": "Tranmere",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.562150380965363,
+"D": 0.24290190246604337,
+"A": 0.19494771656859355,
+"over25": 0.6009120734185575
+},
+"xg": {
+"home": 1.9914730150949245,
+"away": 1.1181452184297649,
+"rho": -0.14015718888384726,
+"sd_home": 0.12962591782699373,
+"sd_away": 0.13700694894425144
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1745454545454546,
+"p": 0.8050522834314063,
+"p_market": 0.802098040494738
+},
+{
+"label": "Home or away",
+"odds": 1.2338709677419355,
+"p": 0.7570980975339565,
+"p_market": 0.7625689365069843
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.57,
+"p": 0.6143196096290021,
+"p_market": 0.6090604904807742
+}
+]
+},
+{
+"home": "Newport County",
+"away": "Barnet",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.31427209622530705,
+"D": 0.2743342957621895,
+"A": 0.41139360801250346,
+"over25": 0.5092213457219288
+},
+"xg": {
+"home": 1.2500564821459552,
+"away": 1.4615795335376451,
+"rho": -0.07606586365521435,
+"sd_home": 0.141527701716611,
+"sd_away": 0.13323382174544945
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2787644787644787,
+"p": 0.7256657042378105,
+"p_market": 0.7308666917213015
+},
+{
+"label": "Away or draw",
+"odds": 1.3719298245614036,
+"p": 0.685727903774693,
+"p_market": 0.6784244290007115
+},
+{
+"label": "Home or draw",
+"odds": 1.559235668789809,
+"p": 0.5886063919874965,
+"p_market": 0.5907088792779869
+}
+]
+},
+{
+"home": "Port Vale",
+"away": "Fleetwood Town",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4575472928274737,
+"D": 0.28488169377631434,
+"A": 0.25757101339621197,
+"over25": 0.44768428279437944
+},
+"xg": {
+"home": 1.4436799510041851,
+"away": 1.023281820152472,
+"rho": -0.08006437136647689,
+"sd_home": 0.13873746900077458,
+"sd_away": 0.13753550691181454
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.264485981308411,
+"p": 0.7424289866037881,
+"p_market": 0.7397115785135612
+},
+{
+"label": "Home or away",
+"odds": 1.2927927927927927,
+"p": 0.7151183062236857,
+"p_market": 0.7227253879097487
+},
+{
+"label": "Away or draw",
+"odds": 1.6985294117647058,
+"p": 0.5424527071725262,
+"p_market": 0.5375630335766902
+}
+]
+},
+{
+"home": "Rochdale",
+"away": "Chesterfield",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.18077263311588207,
+"D": 0.22235262242671883,
+"A": 0.5968747444573991,
+"over25": 0.5674783444230784
+},
+"xg": {
+"home": 0.9913866203305819,
+"away": 1.9672598048253465,
+"rho": -0.03861304039492887,
+"sd_home": 0.1384880054151664,
+"sd_away": 0.1368716205567051
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.1428076256499136,
+"p": 0.8192273668841179,
+"p_market": 0.82497213376494
+},
+{
+"label": "Home or away",
+"odds": 1.1948249619482496,
+"p": 0.7776473775732812,
+"p_market": 0.7886010644986814
+},
+{
+"label": "Away win",
+"odds": 1.57,
+"p": 0.5968747444573991,
+"p_market": 0.6135731982636216
+}
+]
+},
+{
+"home": "Swindon",
+"away": "Crawley Town",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4981997544796213,
+"D": 0.2600683819825143,
+"A": 0.24173186353786447,
+"over25": 0.529285489018154
+},
+"xg": {
+"home": 1.683654600620528,
+"away": 1.1110634735143996,
+"rho": -0.08124178566893805,
+"sd_home": 0.13263824173714642,
+"sd_away": 0.13894343019005573
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.247912885662432,
+"p": 0.7582681364621355,
+"p_market": 0.753696384734286
+},
+{
+"label": "Home or away",
+"odds": 1.2597147950089127,
+"p": 0.7399316180174857,
+"p_market": 0.7463618691700997
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.75,
+"p": 0.5422827970111398,
+"p_market": 0.5430497056493865
+}
+]
+},
+{
+"home": "Walsall",
+"away": "Cheltenham",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6250010951475682,
+"D": 0.2144841422351515,
+"A": 0.1605147626172803,
+"over25": 0.6042220804769042
+},
+"xg": {
+"home": 2.1267283798062953,
+"away": 0.9982879773375808,
+"rho": -0.07710492233548054,
+"sd_home": 0.13013113582544017,
+"sd_away": 0.13752738700042946
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1321739130434785,
+"p": 0.8394852373827197,
+"p_market": 0.8338404814924333
+},
+{
+"label": "Home or away",
+"odds": 1.1966911764705883,
+"p": 0.7855158577648484,
+"p_market": 0.7884479828016256
+},
+{
+"label": "Home win",
+"odds": 1.55,
+"p": 0.6250010951475682,
+"p_market": 0.6222884642940589
+}
+]
+},
+{
+"home": "York",
+"away": "Salford",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-01T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.44230586689991663,
+"D": 0.2620742457232151,
+"A": 0.2956198873768683,
+"over25": 0.5848102576980281
+},
+"xg": {
+"home": 1.6863480231876342,
+"away": 1.3495805882691907,
+"rho": -0.11142256874334996,
+"sd_home": 0.13481000745158386,
+"sd_away": 0.14087427173756645
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.251923076923077,
+"p": 0.737925754276785,
+"p_market": 0.7473692844394926
+},
+{
+"label": "Home or draw",
+"odds": 1.3263157894736843,
+"p": 0.7043801126231317,
+"p_market": 0.703354457037469
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.57,
+"p": 0.5981786839016725,
+"p_market": 0.6090604904807742
+}
+]
+},
+{
+"home": "Burnley",
+"away": "Sheffield United",
+"div": "E1",
+"country": "England",
+"league": "Championship",
+"kickoff": "2027-01-01T17:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.28991892954528364,
+"D": 0.2779190695481857,
+"A": 0.43216200090653073,
+"over25": 0.5023086696166827
+},
+"xg": {
+"home": 1.1872019660773758,
+"away": 1.4962328773199964,
+"rho": -0.0923203186078484,
+"sd_home": 0.13689117930472713,
+"sd_away": 0.13084219734356822
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3037037037037036,
+"p": 0.7220809304518143,
+"p_market": 0.7261355016472684
+},
+{
+"label": "Away or draw",
+"odds": 1.3357142857142856,
+"p": 0.7100810704547165,
+"p_market": 0.7079886988747719
+},
+{
+"label": "Home or draw",
+"odds": 1.6484848484848482,
+"p": 0.5678379990934693,
+"p_market": 0.5658757994779594
+}
+]
+},
+{
+"home": "Leeds",
+"away": "Everton",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-01T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5414319627701261,
+"D": 0.2697331266823919,
+"A": 0.18883491054748205,
+"over25": 0.47363830133392415
+},
+"xg": {
+"home": 1.6680573516640935,
+"away": 0.9004624631003008,
+"rho": -0.11634510697638278,
+"sd_home": 0.1380032626979097,
+"sd_away": 0.14897928108317124
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1886792452830188,
+"p": 0.811165089452518,
+"p_market": 0.8060703392554662
+},
+{
+"label": "Home or away",
+"odds": 1.3053435114503817,
+"p": 0.7302668733176081,
+"p_market": 0.7325397485522023
+},
+{
+"label": "Home handicap -0.5",
+"odds": 1.8,
+"p": 0.5414319630399979,
+"p_market": 0.5345862274328822
+}
+]
+},
+{
+"home": "Cagliari",
+"away": "Genoa",
+"div": "I1",
+"country": "Italy",
+"league": "Serie A",
+"kickoff": "2027-01-02T11:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3542045463772346,
+"D": 0.3237731135775444,
+"A": 0.32202234004522096,
+"over25": 0.3817386980887035
+},
+"xg": {
+"home": 1.1403811282225964,
+"away": 1.0762365795929045,
+"rho": -0.12695499647854608,
+"sd_home": 0.161375131318329,
+"sd_away": 0.15953295362168562
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.4210526315789473,
+"p": 0.677977659954779,
+"p_market": 0.6697576175585451
+},
+{
+"label": "Home or away",
+"odds": 1.3935483870967742,
+"p": 0.6762268864224555,
+"p_market": 0.6835801520447556
+},
+{
+"label": "Away or draw",
+"odds": 1.4693877551020407,
+"p": 0.6457954536227654,
+"p_market": 0.6466622303966993
+}
+]
+},
+{
+"home": "Brighton",
+"away": "Man United",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T12:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5379494086945373,
+"D": 0.23705322876468699,
+"A": 0.22499736254077565,
+"over25": 0.6225378848822175
+},
+"xg": {
+"home": 1.9804540901187706,
+"away": 1.2312847097264525,
+"rho": -0.10016046182272217,
+"sd_home": 0.13531220988302362,
+"sd_away": 0.14121226947847046
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2555746140651802,
+"p": 0.7750026374592243,
+"p_market": 0.7614605611431621
+},
+{
+"label": "Home or away",
+"odds": 1.2455497382198955,
+"p": 0.762946771235313,
+"p_market": 0.7677364036924832
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.53,
+"p": 0.6359467947112216,
+"p_market": 0.6302056146445001
+}
+]
+},
+{
+"home": "Dundee",
+"away": "Dundee United",
+"div": "SC0",
+"country": "Scotland",
+"league": "Premiership",
+"kickoff": "2027-01-02T12:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3188578683274401,
+"D": 0.26430706333660303,
+"A": 0.41683506833595674,
+"over25": 0.5683608851398665
+},
+"xg": {
+"home": 1.3702892569880376,
+"away": 1.5922342865476768,
+"rho": -0.09397305145209173,
+"sd_home": 0.1503311053280144,
+"sd_away": 0.1458110616858388
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.266990291262136,
+"p": 0.7356929366633969,
+"p_market": 0.744083871213099
+},
+{
+"label": "Away or draw",
+"odds": 1.3846153846153846,
+"p": 0.6811421316725598,
+"p_market": 0.677884625023206
+},
+{
+"label": "Home or draw",
+"odds": 1.606153846153846,
+"p": 0.5831649316640432,
+"p_market": 0.5780315037636947
+}
+]
+},
+{
+"home": "Wealdstone",
+"away": "Aldershot",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T13:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5641782126510712,
+"D": 0.23114769658097517,
+"A": 0.20467409076795365,
+"over25": 0.5683701691118946
+},
+"xg": {
+"home": 1.8989354122515358,
+"away": 1.0636365918596373,
+"rho": -0.04264092823561117,
+"sd_home": 0.1327923885457662,
+"sd_away": 0.13438904004335553
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1594594594594594,
+"p": 0.7953259092320464,
+"p_market": 0.8004392957283972
+},
+{
+"label": "Home or away",
+"odds": 1.1947324414715719,
+"p": 0.7688523034190248,
+"p_market": 0.7761147217603455
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.65,
+"p": 0.5816661543287115,
+"p_market": 0.5780681377196628
+}
+]
+},
+{
+"home": "Vallecano",
+"away": "Ath Madrid",
+"div": "SP1",
+"country": "Spain",
+"league": "La Liga",
+"kickoff": "2027-01-02T13:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.1838544927058493,
+"D": 0.23924461215466222,
+"A": 0.5769008951394885,
+"over25": 0.5504361039594632
+},
+"xg": {
+"home": 0.9885725112058624,
+"away": 1.895912292687689,
+"rho": -0.08607618198293186,
+"sd_home": 0.1596911934968535,
+"sd_away": 0.1439611352663482
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.1781305114638447,
+"p": 0.8161455072941507,
+"p_market": 0.8159280595840854
+},
+{
+"label": "Home or away",
+"odds": 1.2518740629685157,
+"p": 0.7607553878453378,
+"p_market": 0.7672472769282642
+},
+{
+"label": "Away win",
+"odds": 1.67,
+"p": 0.5769008951394885,
+"p_market": 0.5831753365123497
+}
+]
+},
+{
+"home": "Eibar",
+"away": "Sociedad B",
+"div": "SP2",
+"country": "Spain",
+"league": "Segunda División",
+"kickoff": "2027-01-02T13:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5650196298523642,
+"D": 0.25111158191958866,
+"A": 0.18386878822804714,
+"over25": 0.536112973120131
+},
+"xg": {
+"home": 1.8465211914107071,
+"away": 0.9769178689747143,
+"rho": -0.11838544993865692,
+"sd_home": 0.1536241984133243,
+"sd_away": 0.16772796378348945
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.159322033898305,
+"p": 0.8161312117719528,
+"p_market": 0.8055419559618213
+},
+{
+"label": "Home or away",
+"odds": 1.2391304347826089,
+"p": 0.7488884180804114,
+"p_market": 0.7520665907797497
+},
+{
+"label": "Home win",
+"odds": 1.71,
+"p": 0.5650196298523642,
+"p_market": 0.557608546741571
+}
+]
+},
+{
+"home": "Fiorentina",
+"away": "Lazio",
+"div": "I1",
+"country": "Italy",
+"league": "Serie A",
+"kickoff": "2027-01-02T14:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.24845133325521182,
+"D": 0.24273828414891327,
+"A": 0.5088103825958749,
+"over25": 0.579717806215585
+},
+"xg": {
+"home": 1.205760799453875,
+"away": 1.8072528921577458,
+"rho": -0.05573750217593151,
+"sd_home": 0.1565138476717108,
+"sd_away": 0.14591394060623375
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.247912885662432,
+"p": 0.7572617158510867,
+"p_market": 0.7627588285993203
+},
+{
+"label": "Away or draw",
+"odds": 1.2820998278829603,
+"p": 0.7515486667447882,
+"p_market": 0.7418115441136097
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.5930672616227571,
+"p_market": 0.5936071493942947
+}
+]
+},
+{
+"home": "Torino",
+"away": "Venezia",
+"div": "I1",
+"country": "Italy",
+"league": "Serie A",
+"kickoff": "2027-01-02T14:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4245923544321832,
+"D": 0.2958808031008706,
+"A": 0.2795268424669462,
+"over25": 0.4674551105602513
+},
+"xg": {
+"home": 1.4260302330669934,
+"away": 1.1180972295064093,
+"rho": -0.12939382396095128,
+"sd_home": 0.15976854962079037,
+"sd_away": 0.1549124181276335
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.3295454545454546,
+"p": 0.7204731575330539,
+"p_market": 0.7153042455465404
+},
+{
+"label": "Home or away",
+"odds": 1.337837837837838,
+"p": 0.7041191968991294,
+"p_market": 0.7106935075122324
+},
+{
+"label": "Away or draw",
+"odds": 1.6374045801526718,
+"p": 0.5754076455678168,
+"p_market": 0.5740022469412269
+}
+]
+},
+{
+"home": "Arsenal",
+"away": "Ipswich",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.8453129293189324,
+"D": 0.10504573724811353,
+"A": 0.049641333432954,
+"over25": 0.6565609170214154
+},
+"xg": {
+"home": 2.8362604327884022,
+"away": 0.5449878866830986,
+"rho": 0.05423673790569592,
+"sd_home": 0.13304449647863406,
+"sd_away": 0.1468893292082323
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0207197382769901,
+"p": 0.9503586665670459,
+"p_market": 0.9473536822683283
+},
+{
+"label": "Home or away",
+"odds": 1.085343228200371,
+"p": 0.8949542627518864,
+"p_market": 0.8957270556538046
+},
+{
+"label": "Home win",
+"odds": 1.17,
+"p": 0.8453129293189324,
+"p_market": 0.8430807379221329
+}
+]
+},
+{
+"home": "Brentford",
+"away": "Crystal Palace",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6223989177251092,
+"D": 0.21667870254809526,
+"A": 0.16092237972679538,
+"over25": 0.5977140160982933
+},
+"xg": {
+"home": 2.1050973201601275,
+"away": 0.9897448463194105,
+"rho": -0.07905150350373602,
+"sd_home": 0.13463245907302643,
+"sd_away": 0.14344319567209785
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.152220338983051,
+"p": 0.8390776202732045,
+"p_market": 0.8344358599928692
+},
+{
+"label": "Home or away",
+"odds": 1.2213578500707214,
+"p": 0.7833212974519046,
+"p_market": 0.7869177267072822
+},
+{
+"label": "Home win",
+"odds": 1.57,
+"p": 0.6223989177251092,
+"p_market": 0.6213535867001512
+}
+]
+},
+{
+"home": "Liverpool",
+"away": "Coventry",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.7844432788618,
+"D": 0.14510576194218314,
+"A": 0.07045095919601674,
+"over25": 0.6962130249630774
+},
+"xg": {
+"home": 2.8077462585357567,
+"away": 0.7866741719738046,
+"rho": -0.1148076132757199,
+"sd_home": 0.13608577710144407,
+"sd_away": 0.14093174278642406
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "high",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0416666666666665,
+"p": 0.9295490408039832,
+"p_market": 0.9295030236104938
+},
+{
+"label": "Home or away",
+"odds": 1.1320754716981132,
+"p": 0.8548942380578167,
+"p_market": 0.8585695329123011
+},
+{
+"label": "Home win",
+"odds": 1.25,
+"p": 0.7844432788618,
+"p_market": 0.7880725565227948
+}
+]
+},
+{
+"home": "Nott'm Forest",
+"away": "Fulham",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.49676017438833237,
+"D": 0.27514719544180294,
+"A": 0.22809263016986453,
+"over25": 0.4664916716654239
+},
+"xg": {
+"home": 1.5580565319414943,
+"away": 0.9822830461019856,
+"rho": -0.0863222545220184,
+"sd_home": 0.145889164707757,
+"sd_away": 0.14773890732966202
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2314814814814816,
+"p": 0.7719073698301353,
+"p_market": 0.77445318890624
+},
+{
+"label": "Home or away",
+"odds": 1.2983333333333333,
+"p": 0.7248528045581969,
+"p_market": 0.7334597128881666
+},
+{
+"label": "Under 2.5 goals",
+"odds": 1.8,
+"p": 0.5213376411185738,
+"p_market": 0.5285427352713827
+}
+]
+},
+{
+"home": "Sunderland",
+"away": "Hull",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4787122944272516,
+"D": 0.2902111785134507,
+"A": 0.2310765270592977,
+"over25": 0.43017818656015017
+},
+"xg": {
+"home": 1.4580538138564607,
+"away": 0.9415143668449245,
+"rho": -0.1002995606639548,
+"sd_home": 0.14754575001899706,
+"sd_away": 0.14433421834115504
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2452830188679247,
+"p": 0.7689234729407023,
+"p_market": 0.7672907192441629
+},
+{
+"label": "Home or away",
+"odds": 1.3333333333333333,
+"p": 0.7097888214865493,
+"p_market": 0.715108784026557
+},
+{
+"label": "Under 2.5 goals",
+"odds": 1.67,
+"p": 0.5583070367746517,
+"p_market": 0.5740358949483358
+}
+]
+},
+{
+"home": "Cambridge",
+"away": "Mansfield",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4291117121897728,
+"D": 0.27709814413835016,
+"A": 0.29379014367187717,
+"over25": 0.49652203912631426
+},
+"xg": {
+"home": 1.4763654524506782,
+"away": 1.1836168288206836,
+"rho": -0.08153507254112567,
+"sd_home": 0.13563142375233792,
+"sd_away": 0.13749274880868836
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2867924528301886,
+"p": 0.72290185586165,
+"p_market": 0.729414111906873
+},
+{
+"label": "Home or draw",
+"odds": 1.3357142857142856,
+"p": 0.7062098563281229,
+"p_market": 0.701354464510147
+},
+{
+"label": "Away or draw",
+"odds": 1.6215384615384616,
+"p": 0.5708882878102273,
+"p_market": 0.5692314235829802
+}
+]
+},
+{
+"home": "Plymouth",
+"away": "Luton",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.24973347220517234,
+"D": 0.2529345884670902,
+"A": 0.49733193932773745,
+"over25": 0.5892255401742204
+},
+"xg": {
+"home": 1.24052954674069,
+"away": 1.8154181528316422,
+"rho": -0.10798153135371244,
+"sd_home": 0.13311145317033563,
+"sd_away": 0.13058879731989528
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.2553571428571428,
+"p": 0.7502665277948277,
+"p_market": 0.752191322005896
+},
+{
+"label": "Home or away",
+"odds": 1.2553571428571428,
+"p": 0.7470654115329098,
+"p_market": 0.752191322005896
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.6,
+"p": 0.6026078642068626,
+"p_market": 0.5979752210368053
+}
+]
+},
+{
+"home": "Stockport",
+"away": "Burton",
+"div": "E2",
+"country": "England",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.7663604359031284,
+"D": 0.14548556483487296,
+"A": 0.08815399926199874,
+"over25": 0.6209188903141895
+},
+"xg": {
+"home": 2.494207582751831,
+"away": 0.7098474603702134,
+"rho": 0.04045873424134924,
+"sd_home": 0.12698215513434594,
+"sd_away": 0.13965768429404143
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.048143053645117,
+"p": 0.9118460007380014,
+"p_market": 0.9099720737158483
+},
+{
+"label": "Home or away",
+"odds": 1.112950340798442,
+"p": 0.8545144351651272,
+"p_market": 0.8596115528524214
+},
+{
+"label": "Home win",
+"odds": 1.27,
+"p": 0.7663604359031284,
+"p_market": 0.7695836265682697
+}
+]
+},
+{
+"home": "Gillingham",
+"away": "Exeter",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.42112668368585854,
+"D": 0.2882085904088301,
+"A": 0.2906647259053114,
+"over25": 0.4493643866779057
+},
+"xg": {
+"home": 1.3734111474513018,
+"away": 1.100062088398496,
+"rho": -0.07687024846934602,
+"sd_home": 0.13938235916796213,
+"sd_away": 0.14090389273919407
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3037037037037036,
+"p": 0.7117914095911699,
+"p_market": 0.7202532301766897
+},
+{
+"label": "Home or draw",
+"odds": 1.32,
+"p": 0.7093352740946887,
+"p_market": 0.7109160860278625
+},
+{
+"label": "Away or draw",
+"odds": 1.6246153846153848,
+"p": 0.5788733163141415,
+"p_market": 0.5688306837954475
+}
+]
+},
+{
+"home": "Northampton",
+"away": "Bristol Rvs",
+"div": "E3",
+"country": "England",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3605586156384622,
+"D": 0.29285683219303055,
+"A": 0.34658455216850725,
+"over25": 0.41862202432644163
+},
+"xg": {
+"home": 1.1920368701065893,
+"away": 1.1634597609239945,
+"rho": -0.05013064922674117,
+"sd_home": 0.1424119493464594,
+"sd_away": 0.1403805165108059
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.315,
+"p": 0.7071431678069695,
+"p_market": 0.7147154707734599
+},
+{
+"label": "Home or draw",
+"odds": 1.453656462585034,
+"p": 0.6534154478314927,
+"p_market": 0.6426422646132699
+},
+{
+"label": "Away or draw",
+"odds": 1.453656462585034,
+"p": 0.6394413843615379,
+"p_market": 0.6426422646132699
+}
+]
+},
+{
+"home": "Altrincham",
+"away": "Yeovil",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.43567900647881774,
+"D": 0.25693977640682136,
+"A": 0.3073812171143608,
+"over25": 0.5489300447490976
+},
+"xg": {
+"home": 1.5826509881738413,
+"away": 1.295354316196179,
+"rho": -0.04745671600959772,
+"sd_home": 0.13863410476774446,
+"sd_away": 0.13731762216569082
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2352941176470589,
+"p": 0.7430602235931785,
+"p_market": 0.7508211149657451
+},
+{
+"label": "Home or draw",
+"odds": 1.3263157894736843,
+"p": 0.6926187828856392,
+"p_market": 0.6963252135480473
+},
+{
+"label": "Away or draw",
+"odds": 1.6363636363636362,
+"p": 0.5643209935211821,
+"p_market": 0.5528536714862077
+}
+]
+},
+{
+"home": "Boston Utd",
+"away": "Eastleigh",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4118450160880144,
+"D": 0.25871543863379765,
+"A": 0.3294395452781879,
+"over25": 0.5485110443081979
+},
+"xg": {
+"home": 1.5301636143613713,
+"away": 1.3460430896281959,
+"rho": -0.04720907911774332,
+"sd_home": 0.1384854534104022,
+"sd_away": 0.1364248584711277
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.232,
+"p": 0.7412845613662022,
+"p_market": 0.7461053761881752
+},
+{
+"label": "Home or draw",
+"odds": 1.3508771929824563,
+"p": 0.670560454721812,
+"p_market": 0.675886371189391
+},
+{
+"label": "Away or draw",
+"odds": 1.5555555555555558,
+"p": 0.5881549839119855,
+"p_market": 0.5780082526224337
+}
+]
+},
+{
+"home": "Carlisle",
+"away": "Solihull",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6748507181837702,
+"D": 0.18777396648028924,
+"A": 0.1373753153359406,
+"over25": 0.658548137407656
+},
+"xg": {
+"home": 2.3867141766734443,
+"away": 1.0044992212738024,
+"rho": -0.061859699588931005,
+"sd_home": 0.1250741589014351,
+"sd_away": 0.13420849177108615
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0793918918918919,
+"p": 0.8626246846640594,
+"p_market": 0.8595702414146337
+},
+{
+"label": "Home or away",
+"odds": 1.1387726638772664,
+"p": 0.8122260335197108,
+"p_market": 0.8151033040400347
+},
+{
+"label": "Home win",
+"odds": 1.42,
+"p": 0.6748507181837702,
+"p_market": 0.6746735454546684
+}
+]
+},
+{
+"home": "Forest Green",
+"away": "Barrow",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4500974177550862,
+"D": 0.25958150643366734,
+"A": 0.2903210758112465,
+"over25": 0.5831494088907471
+},
+"xg": {
+"home": 1.6975754129854945,
+"away": 1.330859442784837,
+"rho": -0.10159040940796782,
+"sd_home": 0.1329460068699347,
+"sd_away": 0.14164687576299087
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2352941176470589,
+"p": 0.7404184935663327,
+"p_market": 0.7456072699689025
+},
+{
+"label": "Home or draw",
+"odds": 1.3125,
+"p": 0.7096789241887536,
+"p_market": 0.698937622230383
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.5965119929992707,
+"p_market": 0.5891152379885477
+}
+]
+},
+{
+"home": "Fylde",
+"away": "Boreham Wood",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.21387895184497294,
+"D": 0.21682275114577043,
+"A": 0.5692982970092567,
+"over25": 0.6872260492898761
+},
+"xg": {
+"home": 1.3240117179286468,
+"away": 2.2200901924716896,
+"rho": -0.09400447027419417,
+"sd_home": 0.15310031441889516,
+"sd_away": 0.1417962674777873
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.1765217391304348,
+"p": 0.7861210481550271,
+"p_market": 0.7882176764382203
+},
+{
+"label": "Home or away",
+"odds": 1.1765217391304348,
+"p": 0.7831772488542297,
+"p_market": 0.7882176764382203
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.36,
+"p": 0.7002676258776575,
+"p_market": 0.7125857191089331
+}
+]
+},
+{
+"home": "Halifax",
+"away": "Southend",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3618842838694143,
+"D": 0.2531714119972414,
+"A": 0.38494430413334435,
+"over25": 0.608591693293911
+},
+"xg": {
+"home": 1.5459365189656025,
+"away": 1.599499189393899,
+"rho": -0.07846182878888135,
+"sd_home": 0.13500794274877714,
+"sd_away": 0.13141817264836966
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2192622950819672,
+"p": 0.7468285880027586,
+"p_market": 0.753904733640103
+},
+{
+"label": "Away or draw",
+"odds": 1.4327759197324414,
+"p": 0.6381157161305857,
+"p_market": 0.6331928935969307
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.53,
+"p": 0.6220065241599471,
+"p_market": 0.6227736093113602
+}
+]
+},
+{
+"home": "Hornchurch",
+"away": "Hartlepool",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.33887461180748824,
+"D": 0.2792225462156976,
+"A": 0.3819028419768142,
+"over25": 0.4968458213233207
+},
+"xg": {
+"home": 1.2842429493841627,
+"away": 1.3770476092758748,
+"rho": -0.07769267122971833,
+"sd_home": 0.16445857189578497,
+"sd_away": 0.15412690355974895
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2495,
+"p": 0.7207774537843024,
+"p_market": 0.7277453634068122
+},
+{
+"label": "Away or draw",
+"odds": 1.3969298245614035,
+"p": 0.6611253881925118,
+"p_market": 0.6441600494451161
+},
+{
+"label": "Home or draw",
+"odds": 1.4288793103448274,
+"p": 0.6180971580231858,
+"p_market": 0.6280945871480719
+}
+]
+},
+{
+"home": "Sutton",
+"away": "Harrogate",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2831528377561364,
+"D": 0.26598023656737124,
+"A": 0.45086692567649245,
+"over25": 0.5130591370235204
+},
+"xg": {
+"home": 1.1799075963272523,
+"away": 1.547476005546196,
+"rho": -0.059801555822899935,
+"sd_home": 0.13906700314969483,
+"sd_away": 0.1356204058938344
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.251923076923077,
+"p": 0.7340197634326289,
+"p_market": 0.7366303029868513
+},
+{
+"label": "Away or draw",
+"odds": 1.2981818181818183,
+"p": 0.7168471622438637,
+"p_market": 0.7087252758996408
+},
+{
+"label": "Home or draw",
+"odds": 1.6215384615384616,
+"p": 0.5491330743235077,
+"p_market": 0.554644421113508
+}
+]
+},
+{
+"home": "Tamworth",
+"away": "Gateshead",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5458600054538103,
+"D": 0.23472981772097581,
+"A": 0.21941017682521388,
+"over25": 0.6020928921023987
+},
+"xg": {
+"home": 1.943611834361631,
+"away": 1.1714825825569446,
+"rho": -0.07414926353070542,
+"sd_home": 0.1343324777437941,
+"sd_away": 0.13948964445688175
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1839285714285712,
+"p": 0.7805898231747861,
+"p_market": 0.786007184255868
+},
+{
+"label": "Home or away",
+"odds": 1.2017241379310344,
+"p": 0.7652701822790242,
+"p_market": 0.7739876147393483
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.53,
+"p": 0.6155020319588591,
+"p_market": 0.6227736093113602
+}
+]
+},
+{
+"home": "Woking",
+"away": "Scunthorpe",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.49269909221598157,
+"D": 0.24360104022058657,
+"A": 0.26369986756343183,
+"over25": 0.62473922756261
+},
+"xg": {
+"home": 1.8829833696348701,
+"away": 1.3393661002002906,
+"rho": -0.09429464783529859,
+"sd_home": 0.13544842303729981,
+"sd_away": 0.13921928350436977
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.218867924528302,
+"p": 0.7563989597794134,
+"p_market": 0.7622492044697948
+},
+{
+"label": "Home or draw",
+"odds": 1.261061946902655,
+"p": 0.7363001324365681,
+"p_market": 0.735534260831922
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.48,
+"p": 0.6381449125981518,
+"p_market": 0.6500168134039107
+}
+]
+},
+{
+"home": "Worthing",
+"away": "Kidderminster",
+"div": "EC",
+"country": "England",
+"league": "National League",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.48574147277384516,
+"D": 0.2516231071601368,
+"A": 0.2626354200660181,
+"over25": 0.5630412951421971
+},
+"xg": {
+"home": 1.7234682809274884,
+"away": 1.2156928381593053,
+"rho": -0.0646847896721177,
+"sd_home": 0.16829662937200776,
+"sd_away": 0.17283152267828927
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.218867924528302,
+"p": 0.7483768928398633,
+"p_market": 0.7550299944719892
+},
+{
+"label": "Home or draw",
+"odds": 1.2436363636363637,
+"p": 0.737364579933982,
+"p_market": 0.739161199701686
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.67,
+"p": 0.5763069043563204,
+"p_market": 0.5690045351285498
+}
+]
+},
+{
+"home": "Falkirk",
+"away": "Hibernian",
+"div": "SC0",
+"country": "Scotland",
+"league": "Premiership",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2981234365418274,
+"D": 0.2822871841603645,
+"A": 0.419589379297808,
+"over25": 0.5179140102483369
+},
+"xg": {
+"home": 1.2405202761447478,
+"away": 1.506878682473582,
+"rho": -0.12224553584146934,
+"sd_home": 0.14962619871695237,
+"sd_away": 0.15320835761921486
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3037037037037036,
+"p": 0.7177128158396353,
+"p_market": 0.7261355016472684
+},
+{
+"label": "Away or draw",
+"odds": 1.3357142857142856,
+"p": 0.7018765634581725,
+"p_market": 0.7079886988747719
+},
+{
+"label": "Home or draw",
+"odds": 1.6484848484848482,
+"p": 0.580410620702192,
+"p_market": 0.5658757994779594
+}
+]
+},
+{
+"home": "Hearts",
+"away": "Kilmarnock",
+"div": "SC0",
+"country": "Scotland",
+"league": "Premiership",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.7400095039756053,
+"D": 0.16309463399649549,
+"A": 0.09689586202789917,
+"over25": 0.6937495171927023
+},
+"xg": {
+"home": 2.670086664704351,
+"away": 0.9103986418462497,
+"rho": -0.09851764902444593,
+"sd_home": 0.1360650571774902,
+"sd_away": 0.15612498615401765
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0611702127659575,
+"p": 0.9031041379721008,
+"p_market": 0.8965086995231645
+},
+{
+"label": "Home or away",
+"odds": 1.1404072883172562,
+"p": 0.8369053660035044,
+"p_market": 0.836150255723896
+},
+{
+"label": "Home win",
+"odds": 1.33,
+"p": 0.7400095039756053,
+"p_market": 0.7326589552470605
+}
+]
+},
+{
+"home": "Motherwell",
+"away": "St Johnstone",
+"div": "SC0",
+"country": "Scotland",
+"league": "Premiership",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.48704058733595934,
+"D": 0.2630710668483295,
+"A": 0.24988834581571112,
+"over25": 0.5211346190166103
+},
+"xg": {
+"home": 1.64314565079873,
+"away": 1.1175928228036014,
+"rho": -0.07809651038481706,
+"sd_home": 0.1546427122396829,
+"sd_away": 0.15495698565351199
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2648648648648648,
+"p": 0.7501116541842888,
+"p_market": 0.7451492016124394
+},
+{
+"label": "Home or away",
+"odds": 1.2648648648648648,
+"p": 0.7369289331516704,
+"p_market": 0.7451492016124394
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.8,
+"p": 0.5340480491383626,
+"p_market": 0.5285427352713827
+}
+]
+},
+{
+"home": "Inverness C",
+"away": "Dunfermline",
+"div": "SC1",
+"country": "Scotland",
+"league": "Championship",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.30079789037300336,
+"D": 0.27958406045295786,
+"A": 0.4196180491740387,
+"over25": 0.4293274026493226
+},
+"xg": {
+"home": 1.0754388450435206,
+"away": 1.32087355053547,
+"rho": -0.02057796399110502,
+"sd_home": 0.16843513807618893,
+"sd_away": 0.17241118077092973
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2346534653465346,
+"p": 0.7204159395470421,
+"p_market": 0.7342674816724455
+},
+{
+"label": "Away or draw",
+"odds": 1.301834862385321,
+"p": 0.6992021096269966,
+"p_market": 0.6932857732498916
+},
+{
+"label": "Home or draw",
+"odds": 1.5435483870967743,
+"p": 0.5803819508259612,
+"p_market": 0.5724467450776628
+}
+]
+},
+{
+"home": "Morton",
+"away": "Livingston",
+"div": "SC1",
+"country": "Scotland",
+"league": "Championship",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.17191579167756185,
+"D": 0.22839520597430427,
+"A": 0.5996890023481339,
+"over25": 0.5197618776717149
+},
+"xg": {
+"home": 0.8908062874385183,
+"away": 1.8642469675281252,
+"rho": -0.029894889769633,
+"sd_home": 0.16392168278460822,
+"sd_away": 0.16125659802618297
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.0988950276243092,
+"p": 0.8280842083224382,
+"p_market": 0.8363215601709669
+},
+{
+"label": "Home or away",
+"odds": 1.1715160796324655,
+"p": 0.7716047940256958,
+"p_market": 0.7835619151883432
+},
+{
+"label": "Away win",
+"odds": 1.53,
+"p": 0.5996890023481339,
+"p_market": 0.61988347535931
+}
+]
+},
+{
+"home": "Queens Park",
+"away": "Ayr",
+"div": "SC1",
+"country": "Scotland",
+"league": "Championship",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.21009659360543906,
+"D": 0.2479748456824113,
+"A": 0.5419285607121497,
+"over25": 0.48451148544328915
+},
+"xg": {
+"home": 0.9430832554785238,
+"away": 1.6686511390842504,
+"rho": -0.020867558458614748,
+"sd_home": 0.1662481119795526,
+"sd_away": 0.15613675274709188
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.1547169811320754,
+"p": 0.7899034063945609,
+"p_market": 0.792798084643054
+},
+{
+"label": "Home or away",
+"odds": 1.2017241379310344,
+"p": 0.7520251543175888,
+"p_market": 0.7604462666305829
+},
+{
+"label": "Away win",
+"odds": 1.7,
+"p": 0.5419285607121497,
+"p_market": 0.5532443512736369
+}
+]
+},
+{
+"home": "Raith Rvs",
+"away": "Arbroath",
+"div": "SC1",
+"country": "Scotland",
+"league": "Championship",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5717682307357294,
+"D": 0.25258985966869046,
+"A": 0.17564190959558018,
+"over25": 0.4591658038674483
+},
+"xg": {
+"home": 1.6857275331235904,
+"away": 0.8259026393581025,
+"rho": -0.05547435816967995,
+"sd_home": 0.15644043273871305,
+"sd_away": 0.16532777392083411
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.107421875,
+"p": 0.8243580904044199,
+"p_market": 0.8263304556450707
+},
+{
+"label": "Home or away",
+"odds": 1.208006279434851,
+"p": 0.7474101403313096,
+"p_market": 0.755245516546388
+},
+{
+"label": "Home win",
+"odds": 1.62,
+"p": 0.5717682307357294,
+"p_market": 0.5815759721914586
+}
+]
+},
+{
+"home": "Stenhousemuir",
+"away": "Partick",
+"div": "SC1",
+"country": "Scotland",
+"league": "Championship",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.14317931223392424,
+"D": 0.2273331152087857,
+"A": 0.62948757255729,
+"over25": 0.5075558324275334
+},
+"xg": {
+"home": 0.7968193248815271,
+"away": 1.9080128901040567,
+"rho": -0.06358477347339692,
+"sd_home": 0.17096024820978276,
+"sd_away": 0.16597251904206825
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.0728624535315985,
+"p": 0.8568206877660758,
+"p_market": 0.8600628201036046
+},
+{
+"label": "Home or away",
+"odds": 1.1770401106500692,
+"p": 0.7726668847912143,
+"p_market": 0.7834851964700121
+},
+{
+"label": "Away win",
+"odds": 1.48,
+"p": 0.62948757255729,
+"p_market": 0.6435480165736166
+}
+]
+},
+{
+"home": "Airdrie Utd",
+"away": "East Kilbride",
+"div": "SC2",
+"country": "Scotland",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3612789523731105,
+"D": 0.24845459108702128,
+"A": 0.3902664565398683,
+"over25": 0.6015330713255367
+},
+"xg": {
+"home": 1.5227350792453067,
+"away": 1.5897514429975013,
+"rho": -0.04932546523891902,
+"sd_home": 0.1791583439027719,
+"sd_away": 0.16193714992504757
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.1863157894736842,
+"p": 0.7515454089129787,
+"p_market": 0.7612218062290653
+},
+{
+"label": "Away or draw",
+"odds": 1.4033898305084744,
+"p": 0.6387210476268896,
+"p_market": 0.63282682513672
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.5,
+"p": 0.6149414726489772,
+"p_market": 0.6379213858088064
+}
+]
+},
+{
+"home": "East Fife",
+"away": "Hamilton",
+"div": "SC2",
+"country": "Scotland",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.20169163828298683,
+"D": 0.24079860210106635,
+"A": 0.5575097596159468,
+"over25": 0.4780602395706682
+},
+"xg": {
+"home": 0.9043596754773737,
+"away": 1.68168381125282,
+"rho": 0.0031467135129475904,
+"sd_home": 0.16486792496105224,
+"sd_away": 0.15296182747879714
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.140796963946869,
+"p": 0.7983083617170132,
+"p_market": 0.7964418354100897
+},
+{
+"label": "Home or away",
+"odds": 1.1866551126516465,
+"p": 0.7592013978989337,
+"p_market": 0.7642737705056887
+},
+{
+"label": "Away win",
+"odds": 1.67,
+"p": 0.5575097596159468,
+"p_market": 0.5607156059157784
+}
+]
+},
+{
+"home": "Montrose",
+"away": "Cove Rangers",
+"div": "SC2",
+"country": "Scotland",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3751709755848834,
+"D": 0.25712213942841083,
+"A": 0.36770688498670584,
+"over25": 0.5739497221372166
+},
+"xg": {
+"home": 1.502100604577875,
+"away": 1.4851620608286995,
+"rho": -0.06018509822684955,
+"sd_home": 0.15547014016690866,
+"sd_away": 0.1483551795397459
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2123711340206187,
+"p": 0.7428778605715892,
+"p_market": 0.7501684918761583
+},
+{
+"label": "Home or draw",
+"odds": 1.4237288135593222,
+"p": 0.6322931150132942,
+"p_market": 0.6291968141564253
+},
+{
+"label": "Away or draw",
+"odds": 1.4411764705882355,
+"p": 0.6248290244151167,
+"p_market": 0.6206346939674168
+}
+]
+},
+{
+"home": "Peterhead",
+"away": "Ross County",
+"div": "SC2",
+"country": "Scotland",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.09953386851928564,
+"D": 0.1706815603002282,
+"A": 0.7297845711804862,
+"over25": 0.614826095522918
+},
+"xg": {
+"home": 0.7777834589311287,
+"away": 2.3971607971428073,
+"rho": -0.039491261489430815,
+"sd_home": 0.16414386512328794,
+"sd_away": 0.15351294993260345
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.0206611570247934,
+"p": 0.9004661314807144,
+"p_market": 0.9028871783928698
+},
+{
+"label": "Home or away",
+"odds": 1.1079545454545456,
+"p": 0.8293184396997719,
+"p_market": 0.8352403484033315
+},
+{
+"label": "Away win",
+"odds": 1.3,
+"p": 0.7297845711804862,
+"p_market": 0.7381275267962013
+}
+]
+},
+{
+"home": "Queen of Sth",
+"away": "Alloa",
+"div": "SC2",
+"country": "Scotland",
+"league": "League One",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.36482489365814286,
+"D": 0.2539790968330539,
+"A": 0.38119600950880317,
+"over25": 0.6018141820260432
+},
+"xg": {
+"home": 1.537970025392217,
+"away": 1.5758212256460977,
+"rho": -0.07480253839462296,
+"sd_home": 0.1529753285755153,
+"sd_away": 0.1484951128876996
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.211340206185567,
+"p": 0.746020903166946,
+"p_market": 0.7504070410913204
+},
+{
+"label": "Away or draw",
+"odds": 1.4059829059829059,
+"p": 0.6351751063418571,
+"p_market": 0.6376517630406829
+},
+{
+"label": "Home or draw",
+"odds": 1.4583333333333333,
+"p": 0.6188039904911968,
+"p_market": 0.6119411958679963
+}
+]
+},
+{
+"home": "Annan Athletic",
+"away": "Spartans",
+"div": "SC3",
+"country": "Scotland",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3109682181480989,
+"D": 0.24981070255631682,
+"A": 0.43922107929558424,
+"over25": 0.5718157074991278
+},
+"xg": {
+"home": 1.3430956534916219,
+"away": 1.63469766777789,
+"rho": -0.03839771045214176,
+"sd_home": 0.1540953915966675,
+"sd_away": 0.1454997920207495
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2000000000000002,
+"p": 0.7501892974436831,
+"p_market": 0.753228950702789
+},
+{
+"label": "Away or draw",
+"odds": 1.3125,
+"p": 0.6890317818519011,
+"p_market": 0.6833791954576405
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.67,
+"p": 0.5851295499247067,
+"p_market": 0.5690045351285498
+}
+]
+},
+{
+"home": "Clyde",
+"away": "Stranraer",
+"div": "SC3",
+"country": "Scotland",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4593929636546131,
+"D": 0.25129985216528516,
+"A": 0.2893071841801019,
+"over25": 0.5759745932800423
+},
+"xg": {
+"home": 1.692529884116269,
+"away": 1.3037475658366253,
+"rho": -0.05920829286278195,
+"sd_home": 0.15127698250096325,
+"sd_away": 0.152863940629716
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2000000000000002,
+"p": 0.748700147834715,
+"p_market": 0.7587146968928911
+},
+{
+"label": "Home or draw",
+"odds": 1.2857142857142856,
+"p": 0.7106928158198982,
+"p_market": 0.704594715574058
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.57,
+"p": 0.5893081102932972,
+"p_market": 0.6090604904807742
+}
+]
+},
+{
+"home": "Edinburgh City",
+"away": "Elgin",
+"div": "SC3",
+"country": "Scotland",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.32167274208611907,
+"D": 0.255584969941157,
+"A": 0.42274228797272406,
+"over25": 0.5885394532668095
+},
+"xg": {
+"home": 1.4103717784864545,
+"away": 1.6424531179174127,
+"rho": -0.07637183222627182,
+"sd_home": 0.1512679917819719,
+"sd_away": 0.14537834637626493
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2161616161616162,
+"p": 0.7444150300588431,
+"p_market": 0.7495791884869341
+},
+{
+"label": "Away or draw",
+"odds": 1.331858407079646,
+"p": 0.678327257913881,
+"p_market": 0.6795355042223094
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.6,
+"p": 0.6019197739609452,
+"p_market": 0.5979752210368053
+}
+]
+},
+{
+"home": "Forfar",
+"away": "Kelty Hearts",
+"div": "SC3",
+"country": "Scotland",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.36340156931025075,
+"D": 0.264599226658051,
+"A": 0.37199920403169817,
+"over25": 0.5245744895064254
+},
+"xg": {
+"home": 1.3780776958880887,
+"away": 1.3969597127219715,
+"rho": -0.043726202267706335,
+"sd_home": 0.15983705758300185,
+"sd_away": 0.16653864717595038
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.211340206185567,
+"p": 0.735400773341949,
+"p_market": 0.7448831742806465
+},
+{
+"label": "Away or draw",
+"odds": 1.3895652173913042,
+"p": 0.6365984306897492,
+"p_market": 0.6404152251380553
+},
+{
+"label": "Home or draw",
+"odds": 1.440677966101695,
+"p": 0.6280007959683018,
+"p_market": 0.6147016005812983
+}
+]
+},
+{
+"home": "Stirling",
+"away": "Dumbarton",
+"div": "SC3",
+"country": "Scotland",
+"league": "League Two",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4115694450428059,
+"D": 0.24717577657319237,
+"A": 0.3412547783840017,
+"over25": 0.597464126507084
+},
+"xg": {
+"home": 1.6279609792153564,
+"away": 1.4657075319592505,
+"rho": -0.04259203602575233,
+"sd_home": 0.14994657860417746,
+"sd_away": 0.15022629288526745
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "reject",
+"rejected": [
+"Lower divisions are excluded by the tested policy"
+],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.1916666666666667,
+"p": 0.7528242234268077,
+"p_market": 0.7600995646115734
+},
+{
+"label": "Home or draw",
+"odds": 1.3655172413793104,
+"p": 0.6587452216159982,
+"p_market": 0.6552258381214772
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.57,
+"p": 0.6108659840461624,
+"p_market": 0.6090604904807742
+}
+]
+},
+{
+"home": "Levante",
+"away": "Valencia",
+"div": "SP1",
+"country": "Spain",
+"league": "La Liga",
+"kickoff": "2027-01-02T15:15:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3700499756197039,
+"D": 0.2919664651717312,
+"A": 0.3379835592085649,
+"over25": 0.47611029173925756
+},
+"xg": {
+"home": 1.3232519320091138,
+"away": 1.2550528610173417,
+"rho": -0.10686655101000979,
+"sd_home": 0.15209263995081976,
+"sd_away": 0.15773262131438032
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.3245283018867926,
+"p": 0.7080335348282687,
+"p_market": 0.7160249065325535
+},
+{
+"label": "Home or draw",
+"odds": 1.4542372881355934,
+"p": 0.6620164407914351,
+"p_market": 0.6491098560309152
+},
+{
+"label": "Away or draw",
+"odds": 1.4849999999999999,
+"p": 0.629950024380296,
+"p_market": 0.6348652374365316
+}
+]
+},
+{
+"home": "Girona",
+"away": "Sabadell",
+"div": "SP2",
+"country": "Spain",
+"league": "Segunda División",
+"kickoff": "2027-01-02T15:15:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.511055716241585,
+"D": 0.27274877272959425,
+"A": 0.21619551102882067,
+"over25": 0.42050485815578453
+},
+"xg": {
+"home": 1.4883564703538161,
+"away": 0.8743007220157689,
+"rho": -0.04046123044781665,
+"sd_home": 0.18880111163285518,
+"sd_away": 0.2057926879748315
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2145522388059702,
+"p": 0.7838044889711793,
+"p_market": 0.7782131883198178
+},
+{
+"label": "Home or away",
+"odds": 1.279530201342282,
+"p": 0.7272512272704057,
+"p_market": 0.737408540024351
+},
+{
+"label": "Under 2.5 goals",
+"odds": 1.67,
+"p": 0.5681753582138691,
+"p_market": 0.5690045351285498
+}
+]
+},
+{
+"home": "Brest",
+"away": "Marseille",
+"div": "F1",
+"country": "France",
+"league": "Ligue 1",
+"kickoff": "2027-01-02T16:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.34528265388202417,
+"D": 0.2656843146106311,
+"A": 0.38903303150734475,
+"over25": 0.5758984137495748
+},
+"xg": {
+"home": 1.4482429665878018,
+"away": 1.5476934795430255,
+"rho": -0.10183352642447753,
+"sd_home": 0.15602033698229542,
+"sd_away": 0.14770430084230976
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.284466019417476,
+"p": 0.7343156853893689,
+"p_market": 0.7405044114637283
+},
+{
+"label": "Away or draw",
+"odds": 1.4578512396694217,
+"p": 0.6547173461179758,
+"p_market": 0.6486748671958482
+},
+{
+"label": "Home or draw",
+"odds": 1.542857142857143,
+"p": 0.6109669684926553,
+"p_market": 0.6108207213404235
+}
+]
+},
+{
+"home": "Roma",
+"away": "Frosinone",
+"div": "I1",
+"country": "Italy",
+"league": "Serie A",
+"kickoff": "2027-01-02T17:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6735540147299356,
+"D": 0.18312999571047464,
+"A": 0.14331598955958982,
+"over25": 0.767322564073145
+},
+"xg": {
+"home": 2.758097837137265,
+"away": 1.2795138961482342,
+"rho": -0.1708142198954044,
+"sd_home": 0.14755991942917276,
+"sd_away": 0.15562443749169166
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.124031007751938,
+"p": 0.8566840104404102,
+"p_market": 0.8522090594396503
+},
+{
+"label": "Home or away",
+"odds": 1.167785234899329,
+"p": 0.8168700042895254,
+"p_market": 0.82046844329862
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.22,
+"p": 0.7790568426300294,
+"p_market": 0.8024716828505493
+}
+]
+},
+{
+"home": "Bournemouth",
+"away": "Aston Villa",
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"kickoff": "2027-01-02T17:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.42421562331338286,
+"D": 0.2581763251229502,
+"A": 0.31760805156366684,
+"over25": 0.5952750194178904
+},
+"xg": {
+"home": 1.664779255891148,
+"away": 1.4188170033797536,
+"rho": -0.09639689167237568,
+"sd_home": 0.13900611104959248,
+"sd_away": 0.13797862686787046
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.266990291262136,
+"p": 0.7418236748770497,
+"p_market": 0.7490678902420723
+},
+{
+"label": "Home or draw",
+"odds": 1.3991596638655464,
+"p": 0.682391948436333,
+"p_market": 0.675388657558385
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.6086725043985319,
+"p_market": 0.5936071493942947
+}
+]
+},
+{
+"home": "Sociedad",
+"away": "Osasuna",
+"div": "SP1",
+"country": "Spain",
+"league": "La Liga",
+"kickoff": "2027-01-02T17:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5912218810842923,
+"D": 0.2238511913717736,
+"A": 0.18492692754393422,
+"over25": 0.585678168032851
+},
+"xg": {
+"home": 2.0014090606554427,
+"away": 1.0384554430599926,
+"rho": -0.05679256936754668,
+"sd_home": 0.14850376386910866,
+"sd_away": 0.15414925371337398
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1682967959527826,
+"p": 0.8150730724560659,
+"p_market": 0.8186460663493095
+},
+{
+"label": "Home or away",
+"odds": 1.2121212121212122,
+"p": 0.7761488086282265,
+"p_market": 0.7887442666213504
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.5990495138171007,
+"p_market": 0.5936071493942947
+}
+]
+},
+{
+"home": "Valladolid",
+"away": "Burgos",
+"div": "SP2",
+"country": "Spain",
+"league": "Segunda División",
+"kickoff": "2027-01-02T17:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5048369252417498,
+"D": 0.2710857628688162,
+"A": 0.22407731188943406,
+"over25": 0.45563234269563
+},
+"xg": {
+"home": 1.5479498378995333,
+"away": 0.949890402827824,
+"rho": -0.06378135195183456,
+"sd_home": 0.15633676366803614,
+"sd_away": 0.14965365783457601
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1843100189035918,
+"p": 0.7759226881105661,
+"p_market": 0.7890173936032643
+},
+{
+"label": "Home or away",
+"odds": 1.2550918196994993,
+"p": 0.7289142371311839,
+"p_market": 0.7429022224114569
+},
+{
+"label": "Under 2.5 goals",
+"odds": 1.75,
+"p": 0.5323801701297393,
+"p_market": 0.5430497056493865
+}
+]
+},
+{
+"home": "Clermont",
+"away": "Pau FC",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.2898520171258506,
+"D": 0.29224408119428114,
+"A": 0.4179039016798682,
+"over25": 0.47554738409929925
+},
+"xg": {
+"home": 1.1515100544378427,
+"away": 1.424564319291566,
+"rho": -0.11963370263877661,
+"sd_home": 0.16235995025053365,
+"sd_away": 0.15732149765571202
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.2695238095238095,
+"p": 0.7101479828741493,
+"p_market": 0.7142461156702808
+},
+{
+"label": "Home or away",
+"odds": 1.2695238095238095,
+"p": 0.7077559188057188,
+"p_market": 0.7142461156702808
+},
+{
+"label": "Home or draw",
+"odds": 1.55,
+"p": 0.5820960983201318,
+"p_market": 0.5715077686594386
+}
+]
+},
+{
+"home": "Dijon",
+"away": "Nantes",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3262178903202738,
+"D": 0.2942349078139837,
+"A": 0.3795472018657425,
+"over25": 0.47121817079781286
+},
+"xg": {
+"home": 1.22293315727584,
+"away": 1.3360222222988931,
+"rho": -0.11217986614640638,
+"sd_home": 0.2024869421367798,
+"sd_away": 0.19837875627477786
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.26496062992126,
+"p": 0.7057650921860164,
+"p_market": 0.7147789421353142
+},
+{
+"label": "Away or draw",
+"odds": 1.3463503649635036,
+"p": 0.6737821096797262,
+"p_market": 0.6675649005253996
+},
+{
+"label": "Home or draw",
+"odds": 1.443103448275862,
+"p": 0.6204527981342576,
+"p_market": 0.6176561573392862
+}
+]
+},
+{
+"home": "Dunkerque",
+"away": "Boulogne",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.39352204923649425,
+"D": 0.30271044992937324,
+"A": 0.3037675008341324,
+"over25": 0.4960310153964593
+},
+"xg": {
+"home": 1.4258569387957205,
+"away": 1.2321413860990418,
+"rho": -0.17704825510876895,
+"sd_home": 0.16430209138144,
+"sd_away": 0.17572229154466645
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2826923076923076,
+"p": 0.6972895500706267,
+"p_market": 0.7042218058521029
+},
+{
+"label": "Home or draw",
+"odds": 1.3018867924528301,
+"p": 0.6962324991658675,
+"p_market": 0.6928918401651479
+},
+{
+"label": "Away or draw",
+"odds": 1.4745762711864407,
+"p": 0.6064779507635056,
+"p_market": 0.6028863539827493
+}
+]
+},
+{
+"home": "Grenoble",
+"away": "Sochaux",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.37949537789223914,
+"D": 0.31353269713878557,
+"A": 0.3069719249689753,
+"over25": 0.38329720817777224
+},
+"xg": {
+"home": 1.1836329011840916,
+"away": 1.038807838917927,
+"rho": -0.09374083880687566,
+"sd_home": 0.1935805306467811,
+"sd_away": 0.2128064688809815
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "medium",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2787644787644787,
+"p": 0.6930280750310247,
+"p_market": 0.6974352385305609
+},
+{
+"label": "Home or away",
+"odds": 1.2826923076923076,
+"p": 0.6864673028612145,
+"p_market": 0.6950750645693482
+},
+{
+"label": "Away or draw",
+"odds": 1.4449826989619377,
+"p": 0.6205046221077608,
+"p_market": 0.6074896969000911
+}
+]
+},
+{
+"home": "Montpellier",
+"away": "Guingamp",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.4880183856727023,
+"D": 0.28197636333773574,
+"A": 0.23000525098956193,
+"over25": 0.4960482416574879
+},
+"xg": {
+"home": 1.610757288675845,
+"away": 1.0473120181397055,
+"rho": -0.14125795398378094,
+"sd_home": 0.1640305424433825,
+"sd_away": 0.16276410137027053
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.192156862745098,
+"p": 0.769994749010438,
+"p_market": 0.7657775559184037
+},
+{
+"label": "Home or away",
+"odds": 1.2553571428571428,
+"p": 0.7180236366622642,
+"p_market": 0.7248439550779202
+},
+{
+"label": "Away handicap +0.5",
+"odds": 1.83,
+"p": 0.5119816143354008,
+"p_market": 0.5212227661436052
+}
+]
+},
+{
+"home": "Rodez",
+"away": "Red Star",
+"div": "F2",
+"country": "France",
+"league": "Ligue 2",
+"kickoff": "2027-01-02T18:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.3621766663311379,
+"D": 0.271867543835322,
+"A": 0.36595578983354005,
+"over25": 0.57057107627656
+},
+"xg": {
+"home": 1.481863006061393,
+"away": 1.4904197880705088,
+"rho": -0.1219777795496752,
+"sd_home": 0.15885804875923643,
+"sd_away": 0.16247686862365962
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.225,
+"p": 0.7281324561646779,
+"p_market": 0.7360230642734497
+},
+{
+"label": "Away or draw",
+"odds": 1.406086956521739,
+"p": 0.6378233336688621,
+"p_market": 0.6319884678632752
+},
+{
+"label": "Home or draw",
+"odds": 1.406086956521739,
+"p": 0.6340442101664598,
+"p_market": 0.6319884678632752
+}
+]
+},
+{
+"home": "Monza",
+"away": "Milan",
+"div": "I1",
+"country": "Italy",
+"league": "Serie A",
+"kickoff": "2027-01-02T19:45:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.18594859731928096,
+"D": 0.25301872722944296,
+"A": 0.561032675451276,
+"over25": 0.5449330728734524
+},
+"xg": {
+"home": 1.0004495021128224,
+"away": 1.8604480898875813,
+"rho": -0.13245551775893527,
+"sd_home": 0.15819764017313406,
+"sd_away": 0.14852159315139704
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.188073394495413,
+"p": 0.814051402680719,
+"p_market": 0.8063955428123415
+},
+{
+"label": "Home or away",
+"odds": 1.278846153846154,
+"p": 0.7469812727705569,
+"p_market": 0.7480921604935417
+},
+{
+"label": "Away win",
+"odds": 1.75,
+"p": 0.561032675451276,
+"p_market": 0.5544877033058833
+}
+]
+},
+{
+"home": "Lorient",
+"away": "Auxerre",
+"div": "F1",
+"country": "France",
+"league": "Ligue 1",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5601107950980162,
+"D": 0.26433921480691375,
+"A": 0.17554999009507008,
+"over25": 0.4559077612547569
+},
+"xg": {
+"home": 1.665070796110265,
+"away": 0.8338443742664757,
+"rho": -0.09554647925928002,
+"sd_home": 0.1558979497462995,
+"sd_away": 0.16514538626425299
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.1547169811320754,
+"p": 0.8244500099049299,
+"p_market": 0.8273970070142478
+},
+{
+"label": "Home or away",
+"odds": 1.2841726618705036,
+"p": 0.7356607851930863,
+"p_market": 0.7425803996045536
+},
+{
+"label": "Home win",
+"odds": 1.7,
+"p": 0.5601107950980162,
+"p_market": 0.5699774066188014
+}
+]
+},
+{
+"home": "Monaco",
+"away": "Nice",
+"div": "F1",
+"country": "France",
+"league": "Ligue 1",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.5034371689222819,
+"D": 0.2605892133089826,
+"A": 0.23597361776873552,
+"over25": 0.5693621668904385
+},
+"xg": {
+"home": 1.7905292683180078,
+"away": 1.1764152814830944,
+"rho": -0.13088288808617568,
+"sd_home": 0.15050138776055058,
+"sd_away": 0.1575791335818603
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.2597147950089127,
+"p": 0.7640263822312645,
+"p_market": 0.7603219542622552
+},
+{
+"label": "Home or away",
+"odds": 1.2820998278829603,
+"p": 0.7394107866910173,
+"p_market": 0.7467060813128198
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.67,
+"p": 0.5826634374381745,
+"p_market": 0.5740358949483358
+}
+]
+},
+{
+"home": "Toulouse",
+"away": "Angers",
+"div": "F1",
+"country": "France",
+"league": "Ligue 1",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.6435561296233713,
+"D": 0.2191035110888936,
+"A": 0.13734035928773528,
+"over25": 0.5633125093890381
+},
+"xg": {
+"home": 2.073997065015806,
+"away": 0.8663690830313662,
+"rho": -0.10055678089861367,
+"sd_home": 0.1541406420442102,
+"sd_away": 0.1682693030574312
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.114065180102916,
+"p": 0.8626596407122649,
+"p_market": 0.8623895519237215
+},
+{
+"label": "Home or away",
+"odds": 1.21875,
+"p": 0.7808964889111065,
+"p_market": 0.7883644110408845
+},
+{
+"label": "Home win",
+"odds": 1.5,
+"p": 0.6435561296233713,
+"p_market": 0.650753962964606
+}
+]
+},
+{
+"home": "Troyes",
+"away": "Rennes",
+"div": "F1",
+"country": "France",
+"league": "Ligue 1",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.24596926468740674,
+"D": 0.26202619060339705,
+"A": 0.49200454470919613,
+"over25": 0.5951672131252213
+},
+"xg": {
+"home": 1.254824365864987,
+"away": 1.8282802955834891,
+"rho": -0.15709220183379102,
+"sd_home": 0.1615017501542495,
+"sd_away": 0.15777713697516751
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.2648648648648648,
+"p": 0.7540307353125932,
+"p_market": 0.7524207706620955
+},
+{
+"label": "Home or away",
+"odds": 1.282894736842105,
+"p": 0.7379738093966028,
+"p_market": 0.7415127393312466
+},
+{
+"label": "Over 2.5 goals",
+"odds": 1.62,
+"p": 0.6085644674285025,
+"p_market": 0.5936071493942947
+}
+]
+},
+{
+"home": "Espanol",
+"away": "Barcelona",
+"div": "SP1",
+"country": "Spain",
+"league": "La Liga",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.0649794912635567,
+"D": 0.09584692221192723,
+"A": 0.8391735865245161,
+"over25": 0.7260162285860654
+},
+"xg": {
+"home": 0.7231982922240512,
+"away": 3.0460956119267575,
+"rho": 0.13716069041099346,
+"sd_home": 0.16240694961581326,
+"sd_away": 0.13481519130686545
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Away or draw",
+"odds": 1.0353982300884954,
+"p": 0.9350205087364434,
+"p_market": 0.9335382891173396
+},
+{
+"label": "Home or away",
+"odds": 1.0660592255125283,
+"p": 0.9041530777880729,
+"p_market": 0.9090328661784068
+},
+{
+"label": "Away win",
+"odds": 1.17,
+"p": 0.8391735865245161,
+"p_market": 0.8425711552957466
+}
+]
+},
+{
+"home": "Granada",
+"away": "Almeria",
+"div": "SP2",
+"country": "Spain",
+"league": "Segunda División",
+"kickoff": "2027-01-02T20:00:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.37262003949532435,
+"D": 0.2897640477183191,
+"A": 0.33761591278635655,
+"over25": 0.4619707736685558
+},
+"xg": {
+"home": 1.2981727150547024,
+"away": 1.2244272414321113,
+"rho": -0.08373600390803963,
+"sd_home": 0.14825325386477933,
+"sd_away": 0.14211499248693624
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or away",
+"odds": 1.2980769230769231,
+"p": 0.7102359522816809,
+"p_market": 0.717972859529827
+},
+{
+"label": "Home or draw",
+"odds": 1.4130434782608694,
+"p": 0.6623840872136435,
+"p_market": 0.6558399038373419
+},
+{
+"label": "Away or draw",
+"odds": 1.4747899159663866,
+"p": 0.6273799605046757,
+"p_market": 0.6261872366328312
+}
+]
+},
+{
+"home": "Sp Lisbon",
+"away": "Santa Clara",
+"div": "P1",
+"country": "Portugal",
+"league": "Primeira Liga",
+"kickoff": "2027-01-02T20:30:00+00:00",
+"sufficient": true,
+"reason": null,
+"probs": {
+"H": 0.750083270340998,
+"D": 0.17315823237060213,
+"A": 0.07675849728839995,
+"over25": 0.5760941475827795
+},
+"xg": {
+"home": 2.354266525207476,
+"away": 0.6426102190900992,
+"rho": -0.09123919594931372,
+"sd_home": 0.15683068336975678,
+"sd_away": 0.18189033720391898
+},
+"odds_observed_at": "2026-12-29T13:00:00+00:00",
+"risk": "low",
+"rejected": [],
+"best": [
+{
+"label": "Home or draw",
+"odds": 1.0206611570247934,
+"p": 0.9232415027116001,
+"p_market": 0.9197561985294196
+},
+{
+"label": "Home or away",
+"odds": 1.1435185185185186,
+"p": 0.826841767629398,
+"p_market": 0.8255259851809381
+},
+{
+"label": "Home win",
+"odds": 1.3,
+"p": 0.750083270340998,
+"p_market": 0.7452821837103575
+}
+]
+}
+]

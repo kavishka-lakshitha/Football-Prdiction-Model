@@ -937,5 +937,102 @@
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
 "reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
+},
+{
+"id": 12,
+"created_at": "2027-01-01T21:25:19.290403+00:00",
+"status": "WAIT FOR LINEUP CONFIRMATION",
+"met": true,
+"model_version": "v20261222-0720",
+"date": "2027-01-02",
+"prediction_time": "2027-01-02T02:55:19.009405+05:30",
+"timezone": "Asia/Colombo",
+"matches_analysed": 68,
+"settings": {
+"min_odds": 1.2,
+"max_odds": 1.4,
+"target_prob": 0.75,
+"max_sigma": 0.025,
+"min_team_matches": 10,
+"exclude_lower": true,
+"max_odds_age_hours": 78.0,
+"max_history_age_days": 21,
+"equivalence_tol": 0.005
+},
+"matches_qualified": 36,
+"rejections": {
+"Lower divisions are excluded by the tested policy": 32
+},
+"selections": [
+{
+"fixture_id": 4,
+"div": "E0",
+"country": "England",
+"league": "Premier League",
+"home": "Brentford",
+"away": "Crystal Palace",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"kickoff_local": "2027-01-02 20:30",
+"market": "12",
+"line": null,
+"label": "Home or away",
+"odds": 1.2213578500707214,
+"dutched": true,
+"bookmaker": "bet365",
+"odds_observed_at": "2027-01-01T17:00:00+00:00",
+"p": 0.7833226846590985,
+"p_market": 0.7869177267072822,
+"sigma": 0.010362659953230477,
+"risk": {
+"level": "medium",
+"score": 23,
+"factors": [
+{
+"name": "Short rest",
+"points": 8,
+"detail": "Three days or fewer since the last league match"
+},
+{
+"name": "Injuries unknown",
+"points": 10,
+"detail": "No injury feed connected"
+},
+{
+"name": "Lineups unconfirmed",
+"points": 5,
+"detail": "Published about an hour before kick-off"
+}
+],
+"reject": [],
+"lineups_confirmed": false
+},
+"evidence": [
+"Expected goals 2.11 v 0.99",
+"Elo 1953 v 1788",
+"Points per game over the last 10: 1.8 v 0.6",
+"Bookmaker's margin-free estimate 78.7% against 78.3% here"
+],
+"failure": "The match is drawn (22% likely)"
+}
+],
+"summary": {
+"legs": 1,
+"odds": 1.2213578500707214,
+"prob": 0.7833226846590985,
+"prob_lose": 0.2166773153409015,
+"conservative": 0.772960024705868,
+"interval": [
+0.7621661721296875,
+0.8029015947243242
+],
+"breakeven": 0.8187608569774174,
+"ev": -0.043282689953137776,
+"worst_case": 0.7625973647526375,
+"proven_optimal": true,
+"odds_verified_at": "2027-01-01T17:00:00+00:00",
+"correlation": "One selection per match; residual dependence between matches measured near zero in testing"
+},
+"bookmaker": "bet365 (reference, verify on 1xBet)",
+"reason": "The conservative estimate meets the 75% target. Check team news and the price at your bookmaker before kick-off."
 }
 ]

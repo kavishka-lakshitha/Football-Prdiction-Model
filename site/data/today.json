@@ -1,14 +1,14 @@
 {
 "slip": {
-"id": 11,
-"created_at": "2026-12-31T20:58:58.850854+00:00",
+"id": 12,
+"created_at": "2027-01-01T21:25:19.290403+00:00",
 "status": "WAIT FOR LINEUP CONFIRMATION",
 "met": true,
 "model_version": "v20261222-0720",
-"date": "2027-01-01",
-"prediction_time": "2027-01-01T02:28:58.568332+05:30",
+"date": "2027-01-02",
+"prediction_time": "2027-01-02T02:55:19.009405+05:30",
 "timezone": "Asia/Colombo",
-"matches_analysed": 32,
+"matches_analysed": 68,
 "settings": {
 "min_odds": 1.2,
 "max_odds": 1.4,
@@ -20,43 +20,38 @@
 "max_history_age_days": 21,
 "equivalence_tol": 0.005
 },
-"matches_qualified": 13,
+"matches_qualified": 36,
 "rejections": {
-"Lower divisions are excluded by the tested policy": 19
+"Lower divisions are excluded by the tested policy": 32
 },
 "selections": [
 {
-"fixture_id": 16,
-"div": "E1",
+"fixture_id": 4,
+"div": "E0",
 "country": "England",
-"league": "Championship",
-"home": "Norwich",
-"away": "Lincoln",
-"kickoff": "2027-01-01T15:00:00+00:00",
-"kickoff_local": "2027-01-01 20:30",
+"league": "Premier League",
+"home": "Brentford",
+"away": "Crystal Palace",
+"kickoff": "2027-01-02T15:00:00+00:00",
+"kickoff_local": "2027-01-02 20:30",
 "market": "12",
 "line": null,
 "label": "Home or away",
-"odds": 1.2235649546827794,
+"odds": 1.2213578500707214,
 "dutched": true,
 "bookmaker": "bet365",
-"odds_observed_at": "2026-12-29T13:00:00+00:00",
-"p": 0.7712624410090383,
-"p_market": 0.7777849654588505,
-"sigma": 0.011314722243815805,
+"odds_observed_at": "2027-01-01T17:00:00+00:00",
+"p": 0.7833226846590985,
+"p_market": 0.7869177267072822,
+"sigma": 0.010362659953230477,
 "risk": {
 "level": "medium",
-"score": 38,
+"score": 23,
 "factors": [
 {
 "name": "Short rest",
 "points": 8,
 "detail": "Three days or fewer since the last league match"
-},
-{
-"name": "Market disagreement",
-"points": 15,
-"detail": "The goals model and the bookmaker differ by 9% on the home win"
 },
 {
 "name": "Injuries unknown",
@@ -73,29 +68,29 @@
 "lineups_confirmed": false
 },
 "evidence": [
-"Expected goals 1.92 v 0.97",
-"Elo 1705 v 1598",
-"Points per game over the last 10: 1.8 v 0.7",
-"Bookmaker's margin-free estimate 77.8% against 77.1% here"
+"Expected goals 2.11 v 0.99",
+"Elo 1953 v 1788",
+"Points per game over the last 10: 1.8 v 0.6",
+"Bookmaker's margin-free estimate 78.7% against 78.3% here"
 ],
-"failure": "The match is drawn (23% likely)"
+"failure": "The match is drawn (22% likely)"
 }
 ],
 "summary": {
 "legs": 1,
-"odds": 1.2235649546827794,
-"prob": 0.7712624410090383,
-"prob_lose": 0.2287375589909617,
-"conservative": 0.7599477187652225,
+"odds": 1.2213578500707214,
+"prob": 0.7833226846590985,
+"prob_lose": 0.2166773153409015,
+"conservative": 0.772960024705868,
 "interval": [
-0.7481604794428888,
-0.7926335876219895
+0.7621661721296875,
+0.8029015947243242
 ],
-"breakeven": 0.817283950617284,
-"ev": -0.056310306318246295,
-"worst_case": 0.7486329965214067,
+"breakeven": 0.8187608569774174,
+"ev": -0.043282689953137776,
+"worst_case": 0.7625973647526375,
 "proven_optimal": true,
-"odds_verified_at": "2026-12-29T13:00:00+00:00",
+"odds_verified_at": "2027-01-01T17:00:00+00:00",
 "correlation": "One selection per match; residual dependence between matches measured near zero in testing"
 },
 "bookmaker": "bet365 (reference, verify on 1xBet)",
@@ -139,7 +134,7 @@
 "error": "Awaiting API key"
 }
 ],
-"updated": "2027-01-01T15:21:56.689125+00:00",
+"updated": "2027-01-01T21:25:21.304687+00:00",
 "leagues": 38,
 "results": {
 "added": 2985,
